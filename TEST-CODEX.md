@@ -1,4 +1,14 @@
-# SCIY v1.1 — Codex Acceptance Scenarios
+# ZY科研 2.0 · Acceptance scenarios
+
+Use a clean extraction and follow [the setup and commands](references/run.md). Check the personal library and its original independently.
+
+1. Create a library in a new directory, then repeat the command with the same destination. The second request must leave the directory untouched.
+2. Find a flange and export P03 with Python's standard library. Validate the resulting SVG with audit_svg.py and geometry_signature.py.
+3. In the new library run verify.py with the CAD dependencies installed. Expect 80 components, 240 SVGs, two assemblies and rejection of an unknown part, changed file, wrong bore and misaligned bolt circle.
+4. Rebuild the observation assembly. Expect 25 instances, 30 contacts, 300 pairs checked and dimensions of 216 × 90 × 90 mm.
+5. Set P01 length to 175 mm twice. Expect one new entry in the personal library, a cache hit on the next request and no changes to the installed library.
+
+## Illustration workflows
 
 Manual behavioral tests; they do not prove software operations have run.
 

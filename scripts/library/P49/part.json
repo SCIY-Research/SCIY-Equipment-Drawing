@@ -1,0 +1,57 @@
+{
+  "code": "P49",
+  "name": "高速摄像机",
+  "aliases": "实验设备 高速相机光学镜头 camera",
+  "kind": "lab_camera",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "bfd5ca3a99cd",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 8.881784197001252e-15,
+    "spans_xyz_mm": [
+      108.0,
+      191.0,
+      99.0
+    ],
+    "volume_mm3": 1266431.9602315,
+    "paths": {
+      "front": 22,
+      "top": 44,
+      "iso": 122
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "5bf777338c583c813d7c3f857ca56cecfa023f061189ca89814d3882d1941b1f",
+    "front": "de47d34e67be8b6471fde50fd84d14ce9619c5907c5659b1023fd731c4f6e140",
+    "top": "ab0ab5090e245732257cbb08ca069477cd9a75b3a8aa4ce32efa6e6ef73be2be",
+    "iso": "6d57109090166453aa4822499ba77d788aa7367eb64a8a62770d8c62c44f433e"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "code": "P27",
+  "name": "直齿轮",
+  "aliases": "齿轮 gear",
+  "kind": "mech_gear",
+  "dims": {
+    "h": 16
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "73c5787c97bd",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        16
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 1.7763568394002505e-12,
+    "max_relative_volume_delta": 8.870681966755001e-14,
+    "spans_xyz_mm": [
+      101.910529,
+      101.910529,
+      16.0
+    ],
+    "volume_mm3": 85477.947131,
+    "paths": {
+      "front": 94,
+      "top": 106,
+      "iso": 201
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "6ef3587c48028d3443e4bc052eaebc0704e77265c67b432c107d99f5b6a47ecb",
+    "front": "59e90cdc502039543d93a7b53e3a5a3948da1bdbd5781b1db3c8aef75de8cc10",
+    "top": "a3ab80a5639d158daabf07e5eb6d6b1f43f15a218b7340133d183c6412d765e1",
+    "iso": "0488c43896422a4ae38a782a24a52e3ca4a299c3842598f44c2804dc4d0a6921"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "code": "P55",
+  "name": "指针压力表",
+  "aliases": "实验设备 压力计 gauge",
+  "kind": "lab_gauge",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "6de208d8efd9",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 2.984279490192421e-13,
+    "max_relative_volume_delta": 2.0574930648109557e-09,
+    "spans_xyz_mm": [
+      82.0,
+      30.25833,
+      104.0
+    ],
+    "volume_mm3": 133077.0081219,
+    "paths": {
+      "front": 27,
+      "top": 50,
+      "iso": 107
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "6ab3e5f176d4ab3422e6ff139fbab1f3e84b4d39414a35b0c62ae1a93027d5b8",
+    "front": "59a881eb5fa0bfcbd1930e99995685ad29ca95a35ec5086027e568d8c29d1006",
+    "top": "6abf9d00767838785dc115899e3efc173c02544da118f124279dac0e1acecd5e",
+    "iso": "0dbb50a70d80eb3119f87234af37217809bec9e511f670baa75d541ea273e0a1"
+  }
+}

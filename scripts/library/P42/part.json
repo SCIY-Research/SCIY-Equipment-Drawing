@@ -1,0 +1,70 @@
+{
+  "code": "P42",
+  "name": "多孔工作台",
+  "aliases": "安装板 table",
+  "kind": "mech_table",
+  "dims": {
+    "h": 10
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "22e5000adf27",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        10
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 1.4432899320127035e-15,
+    "spans_xyz_mm": [
+      120.0,
+      80.0,
+      10.0
+    ],
+    "volume_mm3": 88460.1776314,
+    "paths": {
+      "front": 4,
+      "top": 19,
+      "iso": 54
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "b706bdc1a17fac964916e8c3a0a3cdc3cfdcddc3bfa938b563f44520904ac95f",
+    "front": "a92908e44a29c402a98869363ae36b636bbd804d391aeb97ed1b87d4f1a18a42",
+    "top": "8cbe12abaaa446d21a7c72fe1e1d5ec7eb3b535a98a399091e96c434ce6a7e38",
+    "iso": "6320927193112bd54fe25cd116295a18384ae31e406421ee0750d90fa911d64b"
+  }
+}

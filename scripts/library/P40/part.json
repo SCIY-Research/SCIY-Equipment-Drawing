@@ -1,0 +1,70 @@
+{
+  "code": "P40",
+  "name": "工字型材",
+  "aliases": "工字钢 beam",
+  "kind": "mech_beam",
+  "dims": {
+    "h": 88
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "48225120e608",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        88
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 0.0,
+    "spans_xyz_mm": [
+      40.0,
+      50.0,
+      88.0
+    ],
+    "volume_mm3": 56320.0,
+    "paths": {
+      "front": 4,
+      "top": 12,
+      "iso": 24
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "7a7289ff365dbd74f577808f2fd93d89624cf53cb676118e1060095107345bf4",
+    "front": "4f1b68785f16dd3945b0394b4fc24ceb3090249e73b3ed26c3b609a85dedc495",
+    "top": "ffe21b45d5ea88c358acd192fb4c18bf6da4159b503398f000bba6ea4287947d",
+    "iso": "51ff453b69550c8d85d9c0aa226f6f4ab1b3478d3a241faa094cca5fadc2fa3d"
+  }
+}

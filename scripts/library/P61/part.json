@@ -1,0 +1,57 @@
+{
+  "code": "P61",
+  "name": "卧式离心泵",
+  "aliases": "实验设备 水泵 pump",
+  "kind": "lab_pump",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "20424a0c017f",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 1.199040866595169e-14,
+    "spans_xyz_mm": [
+      212.5,
+      94.0,
+      132.0
+    ],
+    "volume_mm3": 762579.667831,
+    "paths": {
+      "front": 78,
+      "top": 96,
+      "iso": 139
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "0d817202182eaa241dff3245ab8b600932edf1c83bf6651ed2e2dbc11ceb5272",
+    "front": "ac2bb9787513dacbe33d64afd3dae3f584ed03de7e515837ff542dd9c8f70b1e",
+    "top": "fb9100f6b24e836ec02da7dbb0c688aa60221ca8287812fde00237c4da62bf96",
+    "iso": "e07627378ce967902e44d9b95fe78d58212c5adb282a6b5e4fa73b9e2b2fda45"
+  }
+}

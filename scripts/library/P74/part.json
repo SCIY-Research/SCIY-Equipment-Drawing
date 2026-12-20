@@ -1,0 +1,57 @@
+{
+  "code": "P74",
+  "name": "带座量筒",
+  "aliases": "实验设备 量具 graduate",
+  "kind": "lab_graduate",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "7a2498742158",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 6.494360604847316e-12,
+    "max_relative_volume_delta": 2.070565940925917e-13,
+    "spans_xyz_mm": [
+      70.0,
+      60.621778,
+      166.0
+    ],
+    "volume_mm3": 78424.9356871,
+    "paths": {
+      "front": 72,
+      "top": 12,
+      "iso": 153
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "765c9dc83877bc68f35eadfccc801b4f84e1d42cc8a8fa468929c2df4af0c45a",
+    "front": "022bd4c3b29cf9ff404995df4dba5cdc9073f60871ebe6082b6cdde1b4fe16f1",
+    "top": "866c75e2f8f69b3fac2fd9d09d1027d022663ecb4ef772ed7f2236b3f0e539f1",
+    "iso": "3c3b21a2aefe76f8550d7def7f319f9cef5aaaa862505182ad34e7b67efdb777"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "code": "P37",
+  "name": "长圆孔连杆",
+  "aliases": "槽杆 link",
+  "kind": "mech_link",
+  "dims": {
+    "h": 10
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "147d762711da",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        10
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 4.374278717023117e-14,
+    "spans_xyz_mm": [
+      102.0,
+      26.0,
+      10.0
+    ],
+    "volume_mm3": 19752.9200659,
+    "paths": {
+      "front": 10,
+      "top": 15,
+      "iso": 31
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "327c3085974fbe1f07b68e06bdc8283ae8bc63c365dc38a3777a1516d144c855",
+    "front": "fbfdd5f904ee1ce698cccfe16c82ea8247285ec51920f72123cc30bb9915fd51",
+    "top": "ac6c2e435b06cddcb66201708f46684aa467bfc35837b7c6531abc6f5202b0bb",
+    "iso": "d2ba42d185d8b3d25231a22e85bd9c461b9e4191bac089b89dbbd70bde56403a"
+  }
+}

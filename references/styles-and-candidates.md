@@ -16,7 +16,7 @@ Minimal tonal complexity, high structural readability, optimized for later vecto
 
 ## Candidate Count
 
-Supported: 1 / 2 / 4. Maximum 4 in v1.1.
+Follow the requested count. For a three-style comparison, keep the viewpoint fixed and compare line art, flat scientific color and a material rendering.
 
 If the user provides count, do not ask again. Otherwise ask concisely.
 

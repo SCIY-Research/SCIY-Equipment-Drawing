@@ -1,0 +1,57 @@
+{
+  "code": "P70",
+  "name": "超声清洗槽",
+  "aliases": "实验设备 清洗机 bath",
+  "kind": "lab_bath",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "2876068d2971",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 6.661338147750939e-16,
+    "spans_xyz_mm": [
+      180.0,
+      129.0,
+      100.0
+    ],
+    "volume_mm3": 906736.1897329,
+    "paths": {
+      "front": 25,
+      "top": 27,
+      "iso": 75
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "c5b632c9a9e3309a066d6868869752cca7e3bf516d01891b48de019d54a99e21",
+    "front": "59de5d0a59fa7d9877a567be9c13db8e0289123fc108a93da00f5e1c7ff5039d",
+    "top": "7b55a1ed3fc6d0acbe03094787aa2bd368f38b8e598ece84c590bb627a478b46",
+    "iso": "f70c4d5381129d48f7563359f7a10f3e46f495e37d0e4e2af149f03e509f5e45"
+  }
+}

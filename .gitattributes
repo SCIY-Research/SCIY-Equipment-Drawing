@@ -1,0 +1,6 @@
+# The component registry verifies these files byte for byte.
+scripts/parts.py -text
+scripts/mechanical.py -text
+scripts/lab.py -text
+scripts/library/** -text
+scripts/examples/** -text

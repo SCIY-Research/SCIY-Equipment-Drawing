@@ -1,0 +1,70 @@
+{
+  "code": "P24",
+  "name": "开口夹紧环",
+  "aliases": "轴环 clamp",
+  "kind": "mech_clamp",
+  "dims": {
+    "h": 18
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "ce46dd31711a",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        18
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 4.405364961712621e-13,
+    "max_relative_volume_delta": 1.8829382497642655e-13,
+    "spans_xyz_mm": [
+      49.95496,
+      50.0,
+      18.0
+    ],
+    "volume_mm3": 23090.6419482,
+    "paths": {
+      "front": 7,
+      "top": 20,
+      "iso": 21
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "282dc48bed848244b27c5679d8409da4f38c1878064442b86a48d77126249a4d",
+    "front": "653fe55c82b944272cf48919c5c342830bd8b0f3425115012b7e2e95f197fd2c",
+    "top": "0aa0dd22cd46ea059f9d3dbf04d4d167d1456a7954572d1b0c683f22f0517751",
+    "iso": "2462b361c61b4f6b88f7b4336e60d3eba9cc61a67e4920618f7f2612d240a46e"
+  }
+}

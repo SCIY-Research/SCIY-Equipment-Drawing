@@ -1,0 +1,66 @@
+{
+  "code": "P11",
+  "name": "四孔安装底板",
+  "aliases": "支架 基板 矩形板",
+  "kind": "plate",
+  "dims": {
+    "x": 140,
+    "y": 86,
+    "h": 9,
+    "px": 112,
+    "py": 58,
+    "hole": 8
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "b9f928c209b0",
+  "ports": {
+    "mount": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "grid": [
+        112,
+        58
+      ],
+      "hole": 8
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 2.220446049250313e-16,
+    "spans_xyz_mm": [
+      140.0,
+      86.0,
+      9.0
+    ],
+    "volume_mm3": 106550.4426315,
+    "paths": {
+      "front": 4,
+      "top": 8,
+      "iso": 21
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "parts.py",
+    "use": "illustration",
+    "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "eab427cea08684d3e3c069e576cc956b4e652f80bc73de61bee8f4c36d7c73dc",
+    "front": "e975a5ee21b4057a10d604d7cc6a7bc0a7d07afadde06d43803c19607b7e431b",
+    "top": "7fbec9ba5581a5a9f5623a88ec1254749f09a948c98ece3be17cdb0a24c38e00",
+    "iso": "c3addd01c9d7cf924b5205c116cd33c6ef351c4b2122405cf634f7ed6db32187"
+  }
+}

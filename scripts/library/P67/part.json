@@ -1,0 +1,57 @@
+{
+  "code": "P67",
+  "name": "磁力搅拌台",
+  "aliases": "实验设备 加热板 hotplate",
+  "kind": "lab_hotplate",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "089d3ac8ea0a",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 6.661338147750939e-15,
+    "spans_xyz_mm": [
+      140.0,
+      152.0,
+      62.0
+    ],
+    "volume_mm3": 999912.3805948,
+    "paths": {
+      "front": 28,
+      "top": 28,
+      "iso": 81
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "697b5c2c88cc0f321dffc70b127ae831e0d7785832ecbf553647ccf692bcaca2",
+    "front": "f361dd69963b459b992c7e5df63e8ec3e3ef43ceccad8759013cad35fcecc464",
+    "top": "f4277c6280de82f86c2f23392c53ec1fa7e3c70cbd793079b407206f384cb678",
+    "iso": "6b100154ec904f9bdc1acf153e69044cb2ac8a7366bc4a5ce4b3b5a77ff06857"
+  }
+}

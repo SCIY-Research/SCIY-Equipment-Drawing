@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1421" height="981" viewBox="-35.52000 -24.52000 71.04000 49.04000">
+<title>燕尾滑块 · top · 示意</title>
+<g id="LINEART" fill="none" stroke="#173d53" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.192000">
+<path id="e0" d="M-32,21L32,21"/>
+<path id="e1" d="M32,21L32,-21"/>
+<path id="e2" d="M32,-21L10,-21"/>
+<path id="e3" d="M10,-21L17,-5"/>
+<path id="e4" d="M17,-5L-17,-5"/>
+<path id="e5" d="M-17,-5L-10,-21"/>
+<path id="e6" d="M-10,-21L-32,-21"/>
+<path id="e7" d="M-32,-21L-32,21"/>
+</g>
+</svg>

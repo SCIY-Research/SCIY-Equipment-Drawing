@@ -1,0 +1,57 @@
+{
+  "code": "P75",
+  "name": "螺口试剂瓶",
+  "aliases": "实验设备 储液瓶 bottle",
+  "kind": "lab_bottle",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "d949eb6f3ea5",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 2.2870594307278225e-14,
+    "spans_xyz_mm": [
+      78.0,
+      78.0,
+      132.0
+    ],
+    "volume_mm3": 499725.402979,
+    "paths": {
+      "front": 82,
+      "top": 62,
+      "iso": 142
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "9a60f8d8f652a1788e54592a5c9f6f6f2c84e68f096bdceae6b0bff93ec95036",
+    "front": "a61da329c277c140e310d2ed8106987039b7f77e5d054f5262a68a6b4faabeef",
+    "top": "90c86aa8582df35527fdfdd9b37ae3773f3783b4d482c37233e0a3af4ccae323",
+    "iso": "36dc0224d3d36d5090747c5c2e4d2d52fd50d0fd654302ce434a1709d00f426b"
+  }
+}

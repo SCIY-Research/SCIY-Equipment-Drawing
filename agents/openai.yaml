@@ -1,4 +1,4 @@
 interface:
-  display_name: "科研设备绘图"
-  short_description: "多候选科研设备重建、几何锁定上色与可编辑/PPT兼容矢量导出"
-  default_prompt: "使用 $equipment-image-drawing 绘制科研设备：先判断公开/自建来源并选择风格与候选数量，再选定母版、生成线稿、用 Adobe Illustrator 矢量化；确认线稿后锁定几何，只做分层上色与矢量光影，并分别验证可编辑 AI 工程文件和 PPT 兼容 SVG。"
+  display_name: "ZY科研 · 科研设备绘制 2.0"
+  short_description: "实拍复绘、个人零件库、二维矢量图与三维装配检查"
+  default_prompt: "使用 $equipment-image-drawing 根据参考资料和已有零件绘制实验设备，按需交付二维图或三维装配，并说明已核对的尺寸和假设。"

@@ -1,0 +1,57 @@
+{
+  "code": "P71",
+  "name": "干燥箱",
+  "aliases": "实验设备 烘箱恒温箱 oven",
+  "kind": "lab_oven",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "cf701abf6c1f",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 2.220446049250313e-16,
+    "spans_xyz_mm": [
+      180.0,
+      151.5,
+      185.0
+    ],
+    "volume_mm3": 4593129.7343065,
+    "paths": {
+      "front": 60,
+      "top": 26,
+      "iso": 141
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "860ff28fb7e2e1ddfad0f46b0a9275993a29cf9612e7ae8eac6f970451373e4e",
+    "front": "d0c8ffc9dae2acc16c4dc06c25ad03ff3a34eba3c7e3b93457b8ba53568a1251",
+    "top": "46273e540d3bd9732e7fe1a4e8180718f69a3631b86668b2aa6d778897df45b5",
+    "iso": "05130406601f2774dfc43536e6800778315c5ce3c098dd7f227794c8e90a0cf3"
+  }
+}

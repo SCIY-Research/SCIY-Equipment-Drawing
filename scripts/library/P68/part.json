@@ -1,0 +1,57 @@
+{
+  "code": "P68",
+  "name": "电子天平",
+  "aliases": "实验设备 称量 balance",
+  "kind": "lab_balance",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "31a176682d76",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 5.995204332975845e-15,
+    "spans_xyz_mm": [
+      140.0,
+      168.0,
+      52.0
+    ],
+    "volume_mm3": 786157.7074699,
+    "paths": {
+      "front": 26,
+      "top": 19,
+      "iso": 59
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "959d8bcbcf2a5f1ae4021e6bca938fbc5ae70e7219566e15e4707ec646051f42",
+    "front": "5e892c560e6e3c3da3365bb24a8f41e25ace0bff5ab176df8b9f03bc2f83c670",
+    "top": "d5e84f9e84b6964a92a9e09b03717f1d11919af0395d55035a6223e5a02b663b",
+    "iso": "36c18aae0a97f1056f9aebef0624401aad995ff85baceb9cc3188c05111fa909"
+  }
+}

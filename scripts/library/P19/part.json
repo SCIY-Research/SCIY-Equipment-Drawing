@@ -1,0 +1,70 @@
+{
+  "code": "P19",
+  "name": "六角螺母",
+  "aliases": "螺帽 nut",
+  "kind": "mech_nut",
+  "dims": {
+    "h": 12
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "213a025d3272",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        12
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 7.201350626928615e-12,
+    "max_relative_volume_delta": 4.757305660518796e-13,
+    "spans_xyz_mm": [
+      26.0,
+      22.51666,
+      12.0
+    ],
+    "volume_mm3": 3911.7305303,
+    "paths": {
+      "front": 10,
+      "top": 7,
+      "iso": 16
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "c49b7c038a1cd72dca7e98480bb4a634bb5006269f824abbcbc6bb120fd92ec3",
+    "front": "232cf936e0ff37751575adec722a1b96039bfb8f0f0a8bbc932f4c1c81d22040",
+    "top": "3ecd333b1cf32dd19100687a2842624afc58d3f7a0a1ed1d5e1642c0968aee96",
+    "iso": "9814644bc50271f210bd200d7abd3edff371f21e6f889d3d2f8d483aa875c23a"
+  }
+}

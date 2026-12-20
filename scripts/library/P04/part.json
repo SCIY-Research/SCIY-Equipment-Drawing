@@ -1,0 +1,77 @@
+{
+  "code": "P04",
+  "name": "锥形过渡接头",
+  "aliases": "变径管 接口 管嘴",
+  "kind": "cone",
+  "dims": {
+    "od": 54,
+    "id": 44,
+    "tip": 30,
+    "bore": 20,
+    "h": 36,
+    "land": 7
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "cc96f30d1a23",
+  "ports": {
+    "a": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "bore": 44,
+      "outer": 54
+    },
+    "b": {
+      "point": [
+        0,
+        0,
+        36
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "bore": 20,
+      "outer": 30
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 2.873257187729905e-13,
+    "spans_xyz_mm": [
+      54.0,
+      54.0,
+      36.0
+    ],
+    "volume_mm3": 20923.0070729,
+    "paths": {
+      "front": 10,
+      "top": 3,
+      "iso": 21
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "parts.py",
+    "use": "illustration",
+    "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "e9490971766b6f710434c136b9bc5fde13cdc5aeb1d694d4ef53fabadc4fb0cc",
+    "front": "4d1ae5d64fc45ad38e9e6f3d9beeeb957a1d6f9c298828b9cb27c6cc710be2f9",
+    "top": "101756d90d370d441fa8dc1c6f7bdb1b8499aee9d86f77eff6ad0cc23e89c77b",
+    "iso": "3e7db6e7c05ebaac82b2a24b81fb4e9d63f21e54b28923e75ca3904da7c78311"
+  }
+}

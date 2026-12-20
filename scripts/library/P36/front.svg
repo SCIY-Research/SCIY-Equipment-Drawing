@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1101" height="1421" viewBox="-20.64000 -50.64000 41.28000 53.28000">
+<title>叉形接头 · front · 示意</title>
+<g id="LINEART" fill="none" stroke="#173d53" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.144000">
+<path id="e0" d="M-18,-0L-18,-48"/>
+<path id="e1" d="M18,-0L18,-48"/>
+<path id="e2" d="M-18,-0L18,-0"/>
+<path id="e3" d="M-18,-48L-10,-48"/>
+<path id="e4" d="M-10,-48L-10,-14"/>
+<path id="e5" d="M-10,-14L10,-14"/>
+<path id="e6" d="M10,-48L10,-14"/>
+<path id="e7" d="M10,-48L18,-48"/>
+</g>
+</svg>

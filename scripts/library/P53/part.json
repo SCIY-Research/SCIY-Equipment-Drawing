@@ -1,0 +1,57 @@
+{
+  "code": "P53",
+  "name": "数字示波器",
+  "aliases": "实验设备 波形显示屏 scope",
+  "kind": "lab_scope",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "d0255e4d75bf",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 2.220446049250313e-16,
+    "spans_xyz_mm": [
+      220.0,
+      100.0,
+      151.0
+    ],
+    "volume_mm3": 2477087.7245809,
+    "paths": {
+      "front": 44,
+      "top": 46,
+      "iso": 189
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "c9bc7cbb627ab0c60937b6ea6e738d2340ca68825fe87329be37662d3e91fe98",
+    "front": "c7c2938a561663b5b4a7b50a9af7d573db28b4b6487f550e63abf9c041e173c4",
+    "top": "8a217f709e62b0fc34c09d8572f62ac6010048fb7e3aff1ce7148df9e9f2fffa",
+    "iso": "0f2f37b3f25373abd2ebf8ce30f63b4dfda38a83fd2fa93e85c4064f2d163fe6"
+  }
+}

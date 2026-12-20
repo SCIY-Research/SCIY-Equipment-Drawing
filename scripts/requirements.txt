@@ -1,0 +1,6 @@
+# Tested locally with CPython 3.13 on Windows x64.
+# Existing STEP and SVG retrieval uses only the standard library.
+numpy==2.2.6
+cadquery-ocp-novtk==7.9.3.1.1
+# Optional raster previews for single parts:
+PyMuPDF==1.28.2

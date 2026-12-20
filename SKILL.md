@@ -1,187 +1,38 @@
 ---
 name: equipment-image-drawing
-description: Reconstruct editable scientific-equipment illustrations from photos, papers, CAD references, or existing images using evidence-aware research, controlled AI candidate generation, geometry-locked coloring, Adobe Illustrator vectorization, and separate editable/PPT-compatible exports.
+description: ZY科研的科研设备绘制 2.0。用于实拍参考复绘、实验装置二维插图、机械零件检索、STEP 示意件和按接口装配，或同一模型的二维和三维输出。照片风格候选依赖宿主的图像能力。普通统计图与无设备的流程图不调用。
 ---
 
-# SCIY Equipment Drawing v1.1
+# 科研设备绘制 2.0
 
-Create technically credible, editable scientific-equipment illustrations. Default to one isolated device. Do not expand into a complete experimental workflow unless the user asks for one.
+根据用户要交付的图或模型选择最短路线。沿用已给的实物、照片、型号、视角、风格、尺寸、单位与输出目录。缺少决定性资料时指出具体缺口，仍可完成已知范围的示意。本工具署名使用 ZY科研，保留原始作者和来源。
 
-## Core Principle
+## 使用随附资源
 
-Treat the workflow as four distinct stages:
+以当前 SKILL.md 所在文件夹为基准。直接查看 [设备零件目录](scripts/零件目录.html) 或检索 [索引](scripts/catalog.json)。初始库有 14 类、78 个基础编号和 2 个加长规格，共 80 个 STEP 和 240 张 SVG。轴测、正视、俯视均由实体投影。单件检索与导出 SVG、STEP 只用 Python 标准库。
 
-1. **Understand the real device** — route the input, research only when useful, and identify geometry-critical evidence.
-2. **Generate candidate masters** — choose a visual style, generate controlled alternatives, and select one geometry authority.
-3. **Vectorize without changing identity** — line master to Illustrator, Expand to true vectors, then lock approved geometry.
-4. **Style the locked geometry** — color, shadow, highlight, and compatibility export must not silently redraw the device.
+下列命令的工作目录为本技能的 scripts。用户成果写到其项目内的新目录，用实际路径替换示例的 work 路径。使用正确的 Python 解释器。新变型会写入零件库，首次在技能根目录用 `python -B scripts/create_library.py --out ../MyLabParts` 创建独立库，在该库目录操作。已有专属库时直接在其中运行相关命令。现有输出不覆盖。
 
-Read the matching reference file before each stage:
-
-- [references/routing-and-research.md](references/routing-and-research.md)
-- [references/styles-and-candidates.md](references/styles-and-candidates.md)
-- [references/prompts.md](references/prompts.md)
-- [references/geometry-rules.md](references/geometry-rules.md)
-- [references/illustrator.md](references/illustrator.md)
-- [references/coloring-and-lighting.md](references/coloring-and-lighting.md)
-- [references/ppt-svg-compatibility.md](references/ppt-svg-compatibility.md)
-- [references/quality-review.md](references/quality-review.md)
-
-## Route The Input
-
-- **Public/standard equipment:** user evidence first; official model pages, manuals, dimensions, and multi-view images may supplement missing structure.
-- **Self-built/modified equipment:** user photos, dimensions, sketches, and explanations are authoritative. Internet material may support only standard subcomponents unless the user explicitly says otherwise.
-- **Mixed system:** separate standard commercial components from custom geometry, then recombine.
-- **Existing approved line art:** treat it as the geometry authority.
-
-Use a **soft gate**. Unless the source is genuinely unusable, continue and disclose uncertainty rather than refusing. Ask only for information that would materially improve fidelity.
-
-## Visual Style And Candidate Count
-
-If the user already specifies style or count, do not ask again. Otherwise offer concise choices.
-
-Supported v1.1 styles:
-
-1. `Academic Flat` / 论文扁平风
-2. `Product Reference` / 标准产品参考风
-3. `Technical Illustration` / 技术插画风
-4. `Lineart First` / 线稿优先风
-
-Candidate count: **1 / 2 / 4**, maximum 4.
-
-Default candidate behavior is:
-
-> same device + same chosen style + controlled variation
-
-Do not turn four candidates into four unrelated devices. If the user explicitly asks to compare styles, use Style Comparison Mode instead.
-
-Candidates are **AI master candidates**, not final AI/SVG deliverables. Normally select one candidate before vectorization.
-
-## Candidate Selection
-
-Prefer the candidate with:
-
-1. correct device identity;
-2. faithful critical structure;
-3. coherent proportions and interfaces;
-4. clean geometry suitable for line extraction;
-5. only then visual polish.
-
-Do not choose a prettier candidate that invents or removes functional parts.
-
-## Line Master And Vectorization
-
-After candidate selection:
-
-1. derive a clean line master from the selected geometry;
-2. preserve critical components, supports, interfaces, windows, controls, and functional internals;
-3. use Illustrator Black and White Image Trace with `Ignore White`, then `Expand`;
-4. validate that AI/SVG contain editable vector objects and zero embedded raster images where vector output is promised.
-
-Image Trace may produce closed filled contours rather than centerline strokes. That is acceptable. Do not spend unlimited effort converting everything to centerline strokes.
-
-## Geometry Lock
-
-Once a line/vector result is approved, it becomes the **geometry authority**.
-
-During coloring and lighting, do not:
-
-- Image Trace again;
-- Expand again;
-- Simplify approved paths;
-- regenerate the device;
-- move anchors or control handles;
-- replace approved geometry with a newly traced color image.
-
-Coloring is a **style operation**, not a geometry-generation operation.
-
-Record a geometry signature before and after coloring when practical. Use [scripts/geometry_signature.py](scripts/geometry_signature.py) for SVG-based checks.
-
-## Coloring And Lighting
-
-Preferred layer order:
-
-```text
-LINEART        top, locked
-HIGHLIGHT
-SHADOW
-COLOR_BASE
+```powershell
+python -B sciy.py find 法兰
+python -B sciy.py export P03 --mode both --view iso --out work/flange
 ```
 
-Fill existing closed regions or geometry-matched copies. Use restrained scientific-illustration colors. Add volume with editable vector shading, not by redrawing the equipment.
+模式有 2d、3d、both，单件视角有 iso、front、top。单件生成 record.json，原始参数、基准和来源在 library/编号/part.json。重新建模、装配、PNG 和完整验证需要额外依赖，见 [运行与验收](references/run.md)。
 
-Preferred light source: upper-left unless the user specifies otherwise.
+## 选择绘图方式
 
-Use gradients/opacity/vector clipping only when needed. Avoid heavy blur, raster effects, or photorealistic texture in the default technical workflow.
+处理实拍复绘、Illustrator、SVG 上色或 PowerPoint 交付时，按需参考[二维复绘与几何锁定](references/illustration.md)。用户指定风格或数量时遵从其选择。比较不同画风时保持同一设备、视角与关键结构。修改前后可用 [SVG 审查](scripts/audit_svg.py) 和 [几何签名](scripts/geometry_signature.py) 对照。已有匹配的 STEP 投影可直接使用，单纯零件检索不需要调用图像工具。
 
-## SVG Geometry Rules
+## 按目标分流
 
-Mechanical geometry should stay mechanical:
+- 实拍复绘。先核实图源和使用范围，保持原视角、主体比例、接口、孔位与连线。逐一确认照片里的可见边界、被遮挡部位、需要的标注。不要用生成图冒充实拍。对方希望先选样时，在宿主具备图像能力且获准处理图片的情况下，以同一原图分别生成精细线稿、科研分色和材质渲染，标出原图与候选编号，选择后再精修。没有图像工具时可输出可编辑矢量示意或风格方案，明确尚未生成的内容。
+- 二维图。优先复用相符视角的 SVG。复杂实拍按可见轮廓、主结构、孔系、连接件、线缆等分层绘制，保留重要细节。对照原图检查是否增加、漏画、错接或错位。线稿与填色分层，按需另附 PNG。只要求二维时不强制建三维。
+- 三维图。用规格、图纸、测量记录或有权使用的 CAD 确认基准与单位。拆成部件与接口，先查库再变型。缺件单独建模，记录来源。单张照片不能确定背面、绝对尺寸和公差。按用户允许的范围用示意尺寸，并明确标注。避免把方管、异形法兰或透明窗简化成圆管。分别核对通孔、螺纹底孔、孔位辅助圆、壁厚、朝向和轴向尺寸链。
+- 二维与三维同时要。先回读 STEP 并验收，再从同一装配消隐投影，核对零件编号和视角。结构调整从几何源头开始，保留旧版本。用 [观察管装配清单](scripts/examples/observation/assembly.json) 理解接口写法，其他装置另建清单。装配导出使用 assemble.py，规则见运行与验收。
 
-- straight stays straight;
-- circle stays circular;
-- symmetric stays symmetric;
-- repeated fasteners should remain regular;
-- use clean arcs, circles, ellipses, rectangles, rounded rectangles, and deliberate Bézier curves;
-- avoid thick-paint tracing, duplicated black borders, wobbly edges, and unnecessary anchors.
+## 交付边界
 
-Structure correctness outranks path-count reduction.
+确认当前工作区的网络与数据授权。外部文件与自建件分开保存，记录作者、链接、版本、许可、改绘内容。不要将第三方产品改名登记为自有几何。图像生成、CAD 处理和影片剪辑是独立能力，本包提供本地零件及装配工具，不包含图像模型、自动照片测量、影片中的整机资产或视频生成程序。
 
-## Two Export Targets
-
-v1.1 distinguishes two deliverables:
-
-### Editable Master
-
-Use the `.ai` project file as the continuing-edit master. Preserve editable layers and geometry-lock evidence.
-
-### Presentation SVG
-
-Create a separate SVG for PowerPoint/presentation use when required. Do not overwrite the editable master.
-
-PowerPoint-compatible SVG should avoid relying on unsupported or fragile compositing behavior such as `mix-blend-mode: multiply`, masks, or effects that render differently in PowerPoint. Preserve the actual visible outline rather than replacing it with crude COLOR_BASE strokes.
-
-Read [references/ppt-svg-compatibility.md](references/ppt-svg-compatibility.md) before producing presentation SVG.
-
-## Non-Negotiable Invariants
-
-- Preserve equipment identity and experiment-critical geometry.
-- User-supplied real-device evidence outranks generic internet references.
-- Keep the device fully visible with safe margins unless the user requests a crop.
-- Do not silently add labels, arrows, pipes, sensors, or fittings.
-- Do not mechanically delete every white fill; some encode valid structure/negative space.
-- Do not claim a centerline-stroke result unless inspection proves it.
-- Do not report success from code generation alone. Required software operations must actually run and exported previews must be inspected.
-- Never overwrite the editable engineering master with a presentation-compatibility conversion.
-
-## Recommended Naming
-
-Use the actual Chinese equipment name plus role and ASCII version marker:
-
-```text
-设备名称_原始参考_v01.png
-设备名称_候选01_v01.png
-设备名称_选定母版_v01.png
-设备名称_线稿母版_v01.png
-设备名称_线稿_v01.ai/.svg/_预览.png
-设备名称_技术插画风_上色_v01.ai/.svg/_preview.png
-设备名称_技术插画风_上色_v01_PPT兼容.svg
-```
-
-Preserve user-requested filenames when explicitly provided.
-
-## Completion Report
-
-Report only verified facts relevant to the requested deliverable, including where applicable:
-
-- source type and research decision;
-- chosen style and candidate count;
-- selected candidate and why;
-- Illustrator version and Image Trace/Expand status;
-- path/image counts and vector validation;
-- geometry-lock result;
-- coloring/shadow/highlight method;
-- editable-master vs presentation-SVG status;
-- PowerPoint appearance check, including crop, color, white seams, component connections, and full artboard.
-
-Use [scripts/audit_svg.py](scripts/audit_svg.py) for SVG audits and [scripts/geometry_signature.py](scripts/geometry_signature.py) for repeatable geometry checks.
+逐项说明已核实数据、假设和未核实接口。向用户交付可打开的成品路径、用途和检查结果。实体使用 STEP 交换格式，只有在目标 CAD 宿主实际打开验证后，才能报告该环境的兼容性。不可据此承诺原生特征树、可加工性或实物精度。新装配检查实例清单、端口接触、孔系、配合、干涉及投影，结合物理要求人工核对。

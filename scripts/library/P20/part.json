@@ -1,0 +1,70 @@
+{
+  "code": "P20",
+  "name": "开槽圆螺母",
+  "aliases": "锁紧 locknut",
+  "kind": "mech_locknut",
+  "dims": {
+    "h": 12
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "0072f81a2b06",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        12
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 2.1316282072803006e-14,
+    "max_relative_volume_delta": 8.881784197001252e-14,
+    "spans_xyz_mm": [
+      47.623524,
+      48.0,
+      12.0
+    ],
+    "volume_mm3": 12624.7261375,
+    "paths": {
+      "front": 22,
+      "top": 25,
+      "iso": 53
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "22439fe1f76722a620d78e2bbc1d4c8036400931985394a6ea87318b812396ef",
+    "front": "2b55fae25ed1af28a8ad8d9ca27a9a2844d3bb6c2003cdfc98bdd662eb8a4941",
+    "top": "e6f743bd3473d3d4f73a859cc895c380b651fe631fe5dfa2d7ceeabbcfb8d91a",
+    "iso": "136791c8650d6d5f0e2f65adfbff6e25c1944ebbf7eaa59a0939b010a261d890"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "code": "P30",
+  "name": "槽轮",
+  "aliases": "绳轮 sheave",
+  "kind": "mech_sheave",
+  "dims": {
+    "h": 24
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "56ed39796445",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        24
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 2.7711166694643907e-13,
+    "max_relative_volume_delta": 9.658940314238862e-15,
+    "spans_xyz_mm": [
+      80.0,
+      80.0,
+      24.0
+    ],
+    "volume_mm3": 79833.4157714,
+    "paths": {
+      "front": 10,
+      "top": 8,
+      "iso": 36
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "2f1098dfa09b0133d9382967c02254a074ec63cecc2011357b0a4f3eca5ceffd",
+    "front": "081abf7faa402b446a2f771f6eac0e33d59f67e0dc70902632e4ac835ced0cce",
+    "top": "21bcca2c1691d5214e1f0f070e0b8a1916f68f801e84c4b722e3efcd72c8e7de",
+    "iso": "ea8a8e4f6eaec9500facec7a25cf4ac75671a177a2d4e151fcff4889c8572983"
+  }
+}

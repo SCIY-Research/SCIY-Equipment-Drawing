@@ -1,0 +1,70 @@
+{
+  "code": "P29",
+  "name": "法兰半联轴器",
+  "aliases": "传动 coupling",
+  "kind": "mech_coupling",
+  "dims": {
+    "h": 35
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "564691140cee",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        35
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 5.984102102729594e-14,
+    "spans_xyz_mm": [
+      76.0,
+      76.0,
+      35.0
+    ],
+    "volume_mm3": 55909.8772584,
+    "paths": {
+      "front": 10,
+      "top": 10,
+      "iso": 37
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "a9c15a2ddf3821de0daa9c23a1b0a3fb7156f6eb6ee44650b5bbe392a8e775da",
+    "front": "7a3da87cf8304dffc561e3279e246b5303e7116bb538ed188ab25d53a5f86321",
+    "top": "87ec6df3f779ea348732dfd992e5c8e96a4512894b8f2688613b448951cad621",
+    "iso": "b014f324985e0af8969da86d4a1e6e12ddd335d11ac303ae75ae8edcec3291ee"
+  }
+}

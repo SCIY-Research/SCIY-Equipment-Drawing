@@ -1,0 +1,70 @@
+{
+  "code": "P28",
+  "name": "双槽带轮",
+  "aliases": "皮带轮 pulley",
+  "kind": "mech_pulley",
+  "dims": {
+    "h": 32
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "6c22346fcbbd",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        32
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 1.0516032489249483e-12,
+    "max_relative_volume_delta": 2.537969834293108e-13,
+    "spans_xyz_mm": [
+      60.0,
+      60.0,
+      32.0
+    ],
+    "volume_mm3": 63636.1007911,
+    "paths": {
+      "front": 28,
+      "top": 2,
+      "iso": 30
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "40ccb4b8874b318e87612f1161eddf3e934cc5850bf6483f932d232890e05890",
+    "front": "49f30cee348c44715b0631c109061d9e570c5c0f9146b48c7ffa024df4a9abb0",
+    "top": "61502c3ef8ad91fe6bd2dc744a472269ad106596aecdaafad4df8df399db356d",
+    "iso": "cecbdeb18c5e395bffb435c2be041e39a6e35369320cb77360ca1765cddd5de2"
+  }
+}

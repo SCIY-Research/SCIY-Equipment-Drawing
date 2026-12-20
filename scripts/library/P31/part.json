@@ -1,0 +1,70 @@
+{
+  "code": "P31",
+  "name": "偏心凸轮",
+  "aliases": "从动 cam",
+  "kind": "mech_cam",
+  "dims": {
+    "h": 14
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "a34467c9a64d",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        14
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 7.549516567451064e-15,
+    "spans_xyz_mm": [
+      64.0,
+      64.0,
+      14.0
+    ],
+    "volume_mm3": 42223.0052642,
+    "paths": {
+      "front": 4,
+      "top": 2,
+      "iso": 10
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "23cfb114b378fc6dcbf26f67d23a393ffa788b2f93b75fe819856683a5a20294",
+    "front": "5587efee6fd40eba27348b86742ff39529eca41d464c7635499c25286ed658f6",
+    "top": "79c2b9dc5c356dc17a1dc89d1ca6868ff76ba3d456433b4c602c08c2e5cd51cc",
+    "iso": "8c22074f93bd3aba6589ba1d175a5fccfa87ff5481ba6b219d2a854d56394f08"
+  }
+}

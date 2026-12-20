@@ -1,0 +1,70 @@
+{
+  "code": "P26",
+  "name": "四孔菱形轴承座",
+  "aliases": "支座 housing",
+  "kind": "mech_housing",
+  "dims": {
+    "h": 22
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "e7977e48dc55",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        22
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 7.105427357601002e-15,
+    "max_relative_volume_delta": 2.6867397195928788e-14,
+    "spans_xyz_mm": [
+      96.0,
+      96.0,
+      22.0
+    ],
+    "volume_mm3": 51741.8663846,
+    "paths": {
+      "front": 10,
+      "top": 10,
+      "iso": 28
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "0c0b52263e83272fbc7c9d2e9409c2d2b3dbd0d2026ac91dc0486d1a03cc0f6f",
+    "front": "f48ef34830e281574592d5afb471accd2a08c88f44d117f0de86f2062c8a7fd6",
+    "top": "9b39b2580c105f14aab8cf9bd13d553c9ce912a6a35d44a2eab3f92a9e65864f",
+    "iso": "12d75076a5acd084256af37ca604a37c5e53a12c80ec3f45d3f374dccebfae94"
+  }
+}

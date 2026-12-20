@@ -1,0 +1,73 @@
+{
+  "code": "P09",
+  "name": "圆形观察窗",
+  "aliases": "视窗 镜片 光学片",
+  "kind": "disk",
+  "dims": {
+    "od": 54,
+    "h": 5
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "bbd5f1ecb449",
+  "ports": {
+    "a": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "bore": 0,
+      "outer": 54
+    },
+    "b": {
+      "point": [
+        0,
+        0,
+        5
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "bore": 0,
+      "outer": 54
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 2.220446049250313e-16,
+    "spans_xyz_mm": [
+      54.0,
+      54.0,
+      5.0
+    ],
+    "volume_mm3": 11451.1052223,
+    "paths": {
+      "front": 4,
+      "top": 1,
+      "iso": 7
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "parts.py",
+    "use": "illustration",
+    "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "ee1b297bb207558c0ba0ae9c13a2436ee0ba91c538d50f99e1bd59047f719ec5",
+    "front": "c3aae226c738618ca2c98529692104a3e09a0c63ee4bf1ed1b7e3b10ae27fd3e",
+    "top": "a2b3f63f36a0715ce064edef496854a0c42ab64ee39b1918420231e075a25143",
+    "iso": "83ca295614e4da7cc833340e9b4f4d59a1801656c03705ce90aefac5e1a29c07"
+  }
+}

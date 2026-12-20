@@ -1,0 +1,57 @@
+{
+  "code": "P78",
+  "name": "光学升降台",
+  "aliases": "实验设备 光学平台位移台 stage",
+  "kind": "lab_stage",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "3dee265632ef",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 6.661338147750939e-16,
+    "spans_xyz_mm": [
+      158.0,
+      100.0,
+      36.0
+    ],
+    "volume_mm3": 325246.0522042,
+    "paths": {
+      "front": 16,
+      "top": 30,
+      "iso": 63
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "9fb45ab7b89aa39e039decbf6328f184d9afcabc4d5d09a0e0acf0e86edaff96",
+    "front": "d62eee06aded1f27edcc835bb57562ee1a5c1b09f7fe06a69a3c0e94bf98b445",
+    "top": "9d410eadee5badca61c77bd04734dc4c941b6275961b700a5276692b7b5f9b43",
+    "iso": "2b1995294adda1a0f287d1195648427815bd5baeebebe2b0b93ec64dd8d9df45"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "code": "P15",
+  "name": "四辐手轮",
+  "aliases": "旋钮 调节轮 阀门",
+  "kind": "wheel",
+  "dims": {
+    "od": 84,
+    "rim": 4,
+    "hub": 21,
+    "id": 9,
+    "h": 16,
+    "spoke": 3
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "9bb9db1c2fe1",
+  "ports": {
+    "shaft": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "bore": 9,
+      "outer": 21
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 3.3861802251067274e-13,
+    "spans_xyz_mm": [
+      84.0,
+      84.0,
+      16.0
+    ],
+    "volume_mm3": 19226.3727983,
+    "paths": {
+      "front": 313,
+      "top": 76,
+      "iso": 37
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "parts.py",
+    "use": "illustration",
+    "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "6eabdd38bdbb335fb3d6c1bb4d67f5c9e09f04606384055eeafe21d4c3445ae5",
+    "front": "3ceed3e8fd742dee177767ac1762badc02fc5875c60bebc7532cd7410b8c680f",
+    "top": "76e01e1b9fc726d7a9a5dd5cbafc87f36677e3359b550e0a3c3738ed6c8cdac9",
+    "iso": "f579046750f34c8d0f718c4157c70e313d3fb34e8f3e7ecc27dac6c4e41105e6"
+  }
+}

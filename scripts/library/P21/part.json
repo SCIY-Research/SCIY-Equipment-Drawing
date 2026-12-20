@@ -1,0 +1,70 @@
+{
+  "code": "P21",
+  "name": "带孔销轴",
+  "aliases": "铰接 pin",
+  "kind": "mech_pin",
+  "dims": {
+    "h": 50
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "7e4c3d53f89e",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        50
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 6.217248937900877e-15,
+    "spans_xyz_mm": [
+      26.0,
+      26.0,
+      50.0
+    ],
+    "volume_mm3": 11832.8136001,
+    "paths": {
+      "front": 13,
+      "top": 1,
+      "iso": 15
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "7008480b576742365befcc54fe507a40153183fc5af2079cc7a57e7601517bfa",
+    "front": "75744debf6bd2f47d6990ef01fb8c50f339a0b10db27907847fd778a9d775186",
+    "top": "b6e76cbf4040270ae5631a82c910c25b8737ac7ba1e8787ee4040cc41761cc44",
+    "iso": "7bac1c3271a887f4719362129278f2b3e083f2120264a232223a2abb25030621"
+  }
+}

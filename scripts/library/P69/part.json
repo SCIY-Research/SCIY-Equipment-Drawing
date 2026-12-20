@@ -1,0 +1,57 @@
+{
+  "code": "P69",
+  "name": "微量离心机",
+  "aliases": "实验设备 离心分离 centrifuge",
+  "kind": "lab_centrifuge",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "28d0427bfea9",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 9.992007221626409e-16,
+    "spans_xyz_mm": [
+      150.0,
+      164.0,
+      94.0
+    ],
+    "volume_mm3": 1898862.3210733,
+    "paths": {
+      "front": 31,
+      "top": 24,
+      "iso": 80
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "ec358c3ba46493cba9fb880d85b716bbcdb2347d7bacb22712392eae567ec01d",
+    "front": "d4d96afe2169ba9aec3ff2e93d98d976acfb7b27fd98438fefebabb463569faa",
+    "top": "c2cd25efd37aa344a0325a81cd99ea67718bae182153c341108de64b7d435194",
+    "iso": "4fa5b05156dbef6451ef5a26388c326cdbdaf5f6534f3e205c0b61c3104447f1"
+  }
+}

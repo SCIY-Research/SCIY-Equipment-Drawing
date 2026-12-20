@@ -1,0 +1,73 @@
+{
+  "code": "P05",
+  "name": "连接拉杆",
+  "aliases": "杆件 导向杆",
+  "kind": "rod",
+  "dims": {
+    "od": 6,
+    "h": 156
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "84d11e9a09b1",
+  "ports": {
+    "a": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "bore": 0,
+      "outer": 6
+    },
+    "b": {
+      "point": [
+        0,
+        0,
+        156
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "bore": 0,
+      "outer": 6
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 0.0,
+    "spans_xyz_mm": [
+      6.0,
+      6.0,
+      156.0
+    ],
+    "volume_mm3": 4410.7960856,
+    "paths": {
+      "front": 4,
+      "top": 1,
+      "iso": 7
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "parts.py",
+    "use": "illustration",
+    "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "e74d9680ed958fe9d3116b8436f1e812f51971148268898ef15ffd24b84ae2cb",
+    "front": "1df381f2d202fdfb0b4e05c8ac4d0f83d716a73d51038b03868fbd3daaf0c509",
+    "top": "463d619dd9aba61ef6ed491a8bf82fece652176a9593f35bb121a4676a2e5714",
+    "iso": "d1b50c8a637ac545f4ce1a2d0e9e79d5cf914b1e390ee1c6602958d9017c3d44"
+  }
+}

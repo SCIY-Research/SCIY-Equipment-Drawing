@@ -1,0 +1,70 @@
+{
+  "code": "P34",
+  "name": "燕尾滑块",
+  "aliases": "导向 slide",
+  "kind": "mech_slide",
+  "dims": {
+    "h": 24
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "c35453f9c6fe",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        24
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 8.659739592076221e-15,
+    "spans_xyz_mm": [
+      64.0,
+      42.0,
+      24.0
+    ],
+    "volume_mm3": 54144.0,
+    "paths": {
+      "front": 4,
+      "top": 8,
+      "iso": 14
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "3b1402d727917eaca647a7d63430e492fd7b49d5b1bea88415d6aa056b9d7fb0",
+    "front": "f9585fd1ec9cf730df4bcdb12f1931a028586847051e20b82f03ed28269b31e5",
+    "top": "56f90ab0cce28ac9845a7cd6a4f3e331e36a9eb4b6ff4aa976fe571e73d7fb17",
+    "iso": "4fe86490f5c150ab4b0b9a0eb35d32f39bc2b6cc4b0dd67687d6416994b0977a"
+  }
+}

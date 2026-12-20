@@ -1,5 +1,12 @@
 # Changelog
 
+## v2.0.0
+
+- Added a portable catalog with 80 part specifications, 240 SVG projections and two tested assemblies.
+- Added independent library creation, parameter variants, STEP round trips, contact checks and interference screening.
+- Retained the equipment-image-drawing identifier, illustration references, layered coloring and SVG audit tools.
+- Documented image-generation requirements, source attribution and the limits of illustrative geometry.
+
 ## v1.1
 
 ### Added

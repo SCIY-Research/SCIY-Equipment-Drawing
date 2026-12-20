@@ -1,0 +1,70 @@
+{
+  "code": "P35",
+  "name": "双孔导向座",
+  "aliases": "光轴 guide",
+  "kind": "mech_guide",
+  "dims": {
+    "h": 38
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "768d7b6f8e6d",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        38
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 9.547918011776346e-15,
+    "spans_xyz_mm": [
+      80.0,
+      32.0,
+      38.0
+    ],
+    "volume_mm3": 73403.8958327,
+    "paths": {
+      "front": 4,
+      "top": 6,
+      "iso": 15
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "86961eff2b32e27b4bd3483fe2208ff4541b42e65b4dc9a4b6d8403f3e299c6c",
+    "front": "730d79cd8aafb233533bf5e0481927d7c499440e0dd07afb63991626db882314",
+    "top": "0a7a95569587c72d0a46cee73bbe8a57c4cd22f0e4efa90c020357a2a03f2a2f",
+    "iso": "831a35fceb40ca436e4e755cb3fffa3ce62c8499f548723b59f9705952e2fd42"
+  }
+}

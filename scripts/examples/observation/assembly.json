@@ -1,0 +1,342 @@
+{
+  "name": "双法兰观察管段",
+  "note": "示意装配，拉杆与套环为简化外形，未建紧固螺纹，不作加工或使用依据。",
+  "parts": [
+    {
+      "id": "tube",
+      "code": "P01",
+      "axis": "+X",
+      "xyz": [
+        -60.0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "sealL",
+      "code": "P02",
+      "axis": "-X",
+      "mate": [
+        "tube.a",
+        "a"
+      ]
+    },
+    {
+      "id": "flangeL",
+      "code": "P03",
+      "axis": "-X",
+      "mate": [
+        "sealL.b",
+        "a"
+      ]
+    },
+    {
+      "id": "adapterL",
+      "code": "P04",
+      "axis": "-X",
+      "mate": [
+        "flangeL.b",
+        "a"
+      ]
+    },
+    {
+      "id": "stopL1",
+      "code": "P06",
+      "axis": "-X",
+      "mate": [
+        "flangeL.b",
+        "a"
+      ],
+      "offset": [
+        0,
+        36.0,
+        0.0
+      ],
+      "mode": "hole-seat"
+    },
+    {
+      "id": "stopL2",
+      "code": "P06",
+      "axis": "-X",
+      "mate": [
+        "flangeL.b",
+        "a"
+      ],
+      "offset": [
+        0,
+        18.000000000000004,
+        31.17691453623979
+      ],
+      "mode": "hole-seat"
+    },
+    {
+      "id": "stopL3",
+      "code": "P06",
+      "axis": "-X",
+      "mate": [
+        "flangeL.b",
+        "a"
+      ],
+      "offset": [
+        0,
+        -17.999999999999993,
+        31.176914536239792
+      ],
+      "mode": "hole-seat"
+    },
+    {
+      "id": "stopL4",
+      "code": "P06",
+      "axis": "-X",
+      "mate": [
+        "flangeL.b",
+        "a"
+      ],
+      "offset": [
+        0,
+        -36.0,
+        4.408728476930472e-15
+      ],
+      "mode": "hole-seat"
+    },
+    {
+      "id": "stopL5",
+      "code": "P06",
+      "axis": "-X",
+      "mate": [
+        "flangeL.b",
+        "a"
+      ],
+      "offset": [
+        0,
+        -18.000000000000014,
+        -31.176914536239785
+      ],
+      "mode": "hole-seat"
+    },
+    {
+      "id": "stopL6",
+      "code": "P06",
+      "axis": "-X",
+      "mate": [
+        "flangeL.b",
+        "a"
+      ],
+      "offset": [
+        0,
+        18.000000000000004,
+        -31.17691453623979
+      ],
+      "mode": "hole-seat"
+    },
+    {
+      "id": "sealR",
+      "code": "P02",
+      "axis": "+X",
+      "mate": [
+        "tube.b",
+        "a"
+      ]
+    },
+    {
+      "id": "flangeR",
+      "code": "P03",
+      "axis": "+X",
+      "mate": [
+        "sealR.b",
+        "a"
+      ]
+    },
+    {
+      "id": "adapterR",
+      "code": "P04",
+      "axis": "+X",
+      "mate": [
+        "flangeR.b",
+        "a"
+      ]
+    },
+    {
+      "id": "stopR1",
+      "code": "P06",
+      "axis": "+X",
+      "mate": [
+        "flangeR.b",
+        "a"
+      ],
+      "offset": [
+        0,
+        36.0,
+        0.0
+      ],
+      "mode": "hole-seat"
+    },
+    {
+      "id": "stopR2",
+      "code": "P06",
+      "axis": "+X",
+      "mate": [
+        "flangeR.b",
+        "a"
+      ],
+      "offset": [
+        0,
+        18.000000000000004,
+        31.17691453623979
+      ],
+      "mode": "hole-seat"
+    },
+    {
+      "id": "stopR3",
+      "code": "P06",
+      "axis": "+X",
+      "mate": [
+        "flangeR.b",
+        "a"
+      ],
+      "offset": [
+        0,
+        -17.999999999999993,
+        31.176914536239792
+      ],
+      "mode": "hole-seat"
+    },
+    {
+      "id": "stopR4",
+      "code": "P06",
+      "axis": "+X",
+      "mate": [
+        "flangeR.b",
+        "a"
+      ],
+      "offset": [
+        0,
+        -36.0,
+        4.408728476930472e-15
+      ],
+      "mode": "hole-seat"
+    },
+    {
+      "id": "stopR5",
+      "code": "P06",
+      "axis": "+X",
+      "mate": [
+        "flangeR.b",
+        "a"
+      ],
+      "offset": [
+        0,
+        -18.000000000000014,
+        -31.176914536239785
+      ],
+      "mode": "hole-seat"
+    },
+    {
+      "id": "stopR6",
+      "code": "P06",
+      "axis": "+X",
+      "mate": [
+        "flangeR.b",
+        "a"
+      ],
+      "offset": [
+        0,
+        18.000000000000004,
+        -31.17691453623979
+      ],
+      "mode": "hole-seat"
+    },
+    {
+      "id": "rod1",
+      "code": "P05",
+      "axis": "+X",
+      "mate": [
+        "stopL1.b",
+        "a"
+      ],
+      "mode": "shaft"
+    },
+    {
+      "id": "rod2",
+      "code": "P05",
+      "axis": "+X",
+      "mate": [
+        "stopL2.b",
+        "a"
+      ],
+      "mode": "shaft"
+    },
+    {
+      "id": "rod3",
+      "code": "P05",
+      "axis": "+X",
+      "mate": [
+        "stopL3.b",
+        "a"
+      ],
+      "mode": "shaft"
+    },
+    {
+      "id": "rod4",
+      "code": "P05",
+      "axis": "+X",
+      "mate": [
+        "stopL4.b",
+        "a"
+      ],
+      "mode": "shaft"
+    },
+    {
+      "id": "rod5",
+      "code": "P05",
+      "axis": "+X",
+      "mate": [
+        "stopL5.b",
+        "a"
+      ],
+      "mode": "shaft"
+    },
+    {
+      "id": "rod6",
+      "code": "P05",
+      "axis": "+X",
+      "mate": [
+        "stopL6.b",
+        "a"
+      ],
+      "mode": "shaft"
+    }
+  ],
+  "close": [
+    {
+      "a": "stopR1.b",
+      "b": "rod1.b",
+      "mode": "shaft"
+    },
+    {
+      "a": "stopR2.b",
+      "b": "rod2.b",
+      "mode": "shaft"
+    },
+    {
+      "a": "stopR3.b",
+      "b": "rod3.b",
+      "mode": "shaft"
+    },
+    {
+      "a": "stopR4.b",
+      "b": "rod4.b",
+      "mode": "shaft"
+    },
+    {
+      "a": "stopR5.b",
+      "b": "rod5.b",
+      "mode": "shaft"
+    },
+    {
+      "a": "stopR6.b",
+      "b": "rod6.b",
+      "mode": "shaft"
+    }
+  ]
+}

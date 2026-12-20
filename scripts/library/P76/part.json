@@ -1,0 +1,57 @@
+{
+  "code": "P76",
+  "name": "双口储液罐",
+  "aliases": "实验设备 罐体 tank",
+  "kind": "lab_tank",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "d617809f1e09",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 2.220446049250313e-14,
+    "spans_xyz_mm": [
+      126.0,
+      141.0,
+      163.0
+    ],
+    "volume_mm3": 1527276.8326132,
+    "paths": {
+      "front": 24,
+      "top": 8,
+      "iso": 50
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "6e45d8eb7d8b7e0863b02ced6d2a57e67ba6e396ed4e30ff5addf84b69c6fda5",
+    "front": "c2efe2c24e3db6e795607da11138e00b005fbea9b1cf5fa0faa66f5d78ab9d7c",
+    "top": "21663fb25adb253e003333d2935a4db42d487ec390a9cdc197417adc7f60d15b",
+    "iso": "cbf05caf53b97895b3e50d3a7090cb0c6a3070edbc6fc0b6286ccdf4c0dd0c54"
+  }
+}

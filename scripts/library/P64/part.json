@@ -1,0 +1,57 @@
+{
+  "code": "P64",
+  "name": "散热筋电机",
+  "aliases": "实验设备 驱动马达 motor",
+  "kind": "lab_motor",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "1470eb0055b5",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 3.3306690738754696e-14,
+    "spans_xyz_mm": [
+      127.0,
+      77.0,
+      76.0
+    ],
+    "volume_mm3": 292969.0267993,
+    "paths": {
+      "front": 68,
+      "top": 84,
+      "iso": 122
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "b460db381760cb96acb821d7ad8b60fef5cf40bfbdfedad58426da2bda60807b",
+    "front": "3866297ece13ae37aab1a2d2440222b9551adb29532eaa124ba70889f5079bcd",
+    "top": "34acb6e0912e263d05b1d0d3210527cbcb2ffe2f6149d30f9ad0d83b56a32ef7",
+    "iso": "9df022a7746a78717221c9241d77d20d2e1ec001f54113bcb8b3d9959575a67c"
+  }
+}

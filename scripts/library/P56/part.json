@@ -1,0 +1,57 @@
+{
+  "code": "P56",
+  "name": "数显压力变送器",
+  "aliases": "实验设备 压力传感器 transmitter",
+  "kind": "lab_transmitter",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "82c2d7f2ba4d",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 1.4654943925052066e-14,
+    "spans_xyz_mm": [
+      75.0,
+      55.0,
+      85.0
+    ],
+    "volume_mm3": 120852.6668655,
+    "paths": {
+      "front": 38,
+      "top": 23,
+      "iso": 55
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "e73f2ed39b3bd6d67a13714aa6b3d515527adc7dcde0da7e541e4e14702f99a6",
+    "front": "1d6199afffc37562c696ee53e6691dc160da5431ff2b49c4ba8c3551086bcdec",
+    "top": "f262d6c567ce184b69269aef42670e10084ca13f56f11c5931460b3b32f39621",
+    "iso": "796a23faaf110ae35d61a6229bb7943b71a425619bc04ae7c84231052f867613"
+  }
+}

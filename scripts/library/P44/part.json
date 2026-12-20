@@ -1,0 +1,70 @@
+{
+  "code": "P44",
+  "name": "带颈漏斗",
+  "aliases": "实验容器 funnel",
+  "kind": "mech_funnel",
+  "dims": {
+    "h": 76
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "f9bc55e35353",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        76
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 1.1027623258996755e-11,
+    "max_relative_volume_delta": 9.282574708890934e-13,
+    "spans_xyz_mm": [
+      90.0,
+      90.0,
+      76.0
+    ],
+    "volume_mm3": 33476.8113166,
+    "paths": {
+      "front": 10,
+      "top": 3,
+      "iso": 21
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "46ff6e64460912389a561254fb395fc59b1d9230e85dc8051403ef07378799c3",
+    "front": "bad881f68cbf6449368ab69a4ab1f7fcf00dc05e417a5ce9c71fda1039473b5b",
+    "top": "c79bd1961337bcfb022ec71b12e139e8ef13520907d8076fdb49e733227ae5a1",
+    "iso": "11a39e93fcc2c8e2140469e9e088352727e98958c284649012cc027cc2a03a0b"
+  }
+}

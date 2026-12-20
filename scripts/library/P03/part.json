@@ -1,0 +1,89 @@
+{
+  "code": "P03",
+  "name": "六孔法兰",
+  "aliases": "法兰盘 压环 孔阵列",
+  "kind": "flange",
+  "dims": {
+    "od": 90,
+    "id": 44,
+    "h": 10,
+    "pcd": 72,
+    "n": 6,
+    "hole": 7
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "74cfae4029a8",
+  "ports": {
+    "a": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "bore": 44,
+      "outer": 90,
+      "pattern": {
+        "n": 6,
+        "pcd": 72,
+        "hole": 7
+      },
+      "phase_deg": 0
+    },
+    "b": {
+      "point": [
+        0,
+        0,
+        10
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "bore": 44,
+      "outer": 90,
+      "pattern": {
+        "n": 6,
+        "pcd": 72,
+        "hole": 7
+      },
+      "phase_deg": 0
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 4.3298697960381105e-14,
+    "spans_xyz_mm": [
+      90.0,
+      90.0,
+      10.0
+    ],
+    "volume_mm3": 46102.8721914,
+    "paths": {
+      "front": 4,
+      "top": 8,
+      "iso": 29
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "parts.py",
+    "use": "illustration",
+    "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "81a39fb8505955cd5838d4bb30da2eb095f02ce3891e7944aaaf730076068a3d",
+    "front": "1d76e451cf86109a53052d2149be1ad879192a3191b5e0ac30838e6f878853e8",
+    "top": "96fe7ad4740ddc225f5294f3ef124e1154ef651a30a1a32e46a4e959c7ee16c1",
+    "iso": "7ef512d976bbdad7b5546d92d982f7f4aaf14908dd24953573644a114d845ddf"
+  }
+}

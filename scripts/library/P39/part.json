@@ -1,0 +1,70 @@
+{
+  "code": "P39",
+  "name": "槽形型材",
+  "aliases": "槽钢 channel",
+  "kind": "mech_channel",
+  "dims": {
+    "h": 88
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "8fc204915a98",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        88
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 0.0,
+    "spans_xyz_mm": [
+      50.0,
+      30.0,
+      88.0
+    ],
+    "volume_mm3": 44000.0,
+    "paths": {
+      "front": 4,
+      "top": 8,
+      "iso": 14
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "309ade8e9a116c3395652e5f985abe20d41a13b94ecff72a793d01a1c51768e1",
+    "front": "e86ec24799e41cb71baea08699fcea6e2bcb6bbc446a449c2a07b6c56265545c",
+    "top": "d36b110fcdf3912a3474493c69144ff651898bc18a9ff1c35a057d845ca250f4",
+    "iso": "4d1b172c555b723ea8bbd9ba77a1f5063dfc2e75701979ffa786ce1841837808"
+  }
+}

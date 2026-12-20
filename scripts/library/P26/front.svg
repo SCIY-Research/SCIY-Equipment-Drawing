@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1421" height="434" viewBox="-53.28000 -27.28000 106.56000 32.56000">
+<title>四孔菱形轴承座 · front · 示意</title>
+<g id="LINEART" fill="none" stroke="#173d53" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.288000">
+<path id="e0" d="M48,-0L48,-9"/>
+<path id="e1" d="M0,-0L0,-9"/>
+<path id="e2" d="M0,-9L48,-9"/>
+<path id="e3" d="M0,-0L48,-0"/>
+<path id="e4" d="M-48,-0L-48,-9"/>
+<path id="e5" d="M-48,-0L0,-0"/>
+<path id="e6" d="M-48,-9L0,-9"/>
+<path id="e7" d="M27,-9L27,-22"/>
+<path id="e8" d="M-27,-22L-26.323,-22L-24.3262,-22L-21.1094,-22L-16.8342,-22L-11.7149,-22L-6.00807,-22L-0,-22L6.00807,-22L11.7149,-22L16.8342,-22L21.1094,-22L24.3262,-22L26.323,-22L27,-22"/>
+<path id="e9" d="M-27,-9L-27,-22"/>
+</g>
+</svg>

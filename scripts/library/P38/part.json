@@ -1,0 +1,70 @@
+{
+  "code": "P38",
+  "name": "加筋角座",
+  "aliases": "L型支撑 bracket",
+  "kind": "mech_bracket",
+  "dims": {
+    "h": 50
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "7c68cf0e13d7",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        50
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 1.5765166949677223e-14,
+    "spans_xyz_mm": [
+      72.0,
+      60.0,
+      50.0
+    ],
+    "volume_mm3": 60870.7507218,
+    "paths": {
+      "front": 8,
+      "top": 12,
+      "iso": 26
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "b1f14279dd8bf7a1cdb3635608342512214ce08ae1ed4d35171cc592e9b27f59",
+    "front": "dfed2b2ce660912684832935c97486b4330f042598bf0fe4a25aeaa6d66fb7f0",
+    "top": "d2c4fa5bd861466551787967d75a7e661711b4a8e5942a12055a86085e6264ff",
+    "iso": "2999c63428cf669c076fbf8a639345c9ccadfcb0a30664db4a0f7139bf8c2039"
+  }
+}

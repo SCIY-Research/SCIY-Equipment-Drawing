@@ -1,0 +1,57 @@
+{
+  "code": "P50",
+  "name": "工业相机",
+  "aliases": "实验设备 机器视觉 cmos",
+  "kind": "lab_cmos",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "031bba616bd0",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 4.218847493575595e-15,
+    "spans_xyz_mm": [
+      50.0,
+      94.0,
+      60.0
+    ],
+    "volume_mm3": 166861.7221091,
+    "paths": {
+      "front": 10,
+      "top": 21,
+      "iso": 43
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "9726e8bf885fb645ee44f3c3c8fcab319ab66f3de94d27a1b7ce9290bcd62d39",
+    "front": "0817e179e93f431a0a92362efdb83ee778a39da0b70e82db05f84cc98f583a6e",
+    "top": "09e9982a36394e69656e99e29126d362b217df511e0c9c0882e3e7a3cff9a51b",
+    "iso": "4a6f3bb0fffd8f422aeff6120b28fbcaa9a4e54dfc56cd721e6f2da5979c6960"
+  }
+}

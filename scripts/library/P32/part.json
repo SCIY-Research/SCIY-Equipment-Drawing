@@ -1,0 +1,70 @@
+{
+  "code": "P32",
+  "name": "直齿齿条",
+  "aliases": "齿轮 rack",
+  "kind": "mech_rack",
+  "dims": {
+    "h": 12
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "2d39abc4748f",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        12
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 2.753353101070388e-13,
+    "max_relative_volume_delta": 8.881784197001252e-16,
+    "spans_xyz_mm": [
+      120.0,
+      20.0,
+      12.0
+    ],
+    "volume_mm3": 23356.8,
+    "paths": {
+      "front": 4,
+      "top": 52,
+      "iso": 70
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "d1b0a743913557a3b8b16e0281dc6685fb346fff7cd85bfffc6788a68ce0cd75",
+    "front": "1437680bafd15180f2280784a358590096ccda43280f0ac5a6b1f6644f347934",
+    "top": "70d1c62708c42404ee82a8ee485348847ec017f9681a9cb9420047907ffd73ab",
+    "iso": "c8d531101c239f8f12242bd45df8b9060da1299db33de425621b24af7ea037fb"
+  }
+}

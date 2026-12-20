@@ -1,0 +1,70 @@
+{
+  "code": "P48",
+  "name": "散热器底座",
+  "aliases": "散热片 sink",
+  "kind": "mech_sink",
+  "dims": {
+    "h": 32
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "b86cee562bb9",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        32
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 0.0,
+    "spans_xyz_mm": [
+      84.0,
+      60.0,
+      32.0
+    ],
+    "volume_mm3": 72360.0,
+    "paths": {
+      "front": 40,
+      "top": 58,
+      "iso": 90
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "624604e7e6b29f64a433a86142b9d2cf70d077c6e59e19ac91ef19731babf879",
+    "front": "bacac39e2751279bd20e9631414c9946e4ef6711d720901bb01573afa0bd0001",
+    "top": "b2850cab264672fbdb73d676c12ff658a88e224fdc9a56a54905a0d523e162ff",
+    "iso": "e997d7cd8ee243b37af0a2811c3c67cd0f4f78fb59c82731fc3594d52de066a8"
+  }
+}

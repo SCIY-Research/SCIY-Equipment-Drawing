@@ -1,0 +1,70 @@
+{
+  "code": "P36",
+  "name": "叉形接头",
+  "aliases": "铰链 clevis",
+  "kind": "mech_clevis",
+  "dims": {
+    "h": 48
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "0bd2b95b6f6e",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        48
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 5.551115123125783e-15,
+    "spans_xyz_mm": [
+      36.0,
+      26.0,
+      48.0
+    ],
+    "volume_mm3": 25438.4426315,
+    "paths": {
+      "front": 8,
+      "top": 10,
+      "iso": 25
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "0edd1d5c9db9b320e8e86c7327694201abbc863341916f638e4a2f89519f8d85",
+    "front": "b43c12ff701e10bed263ed3c38c9e25807352149e6fb89e7d3d3de183e5ee06c",
+    "top": "a326dd7e6c2f054771523438aefdc5966941bd3239878675d3458809952dd530",
+    "iso": "5b960dbca1520d1690a0b1d05346809c4cb2435a4fb63be757b70693c5fe32fb"
+  }
+}

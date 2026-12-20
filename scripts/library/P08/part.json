@@ -1,0 +1,76 @@
+{
+  "code": "P08",
+  "name": "带肩轴套",
+  "aliases": "滑套 衬套",
+  "kind": "shoulder",
+  "dims": {
+    "od": 32,
+    "id": 16,
+    "tip": 24,
+    "h": 26,
+    "land": 6
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "20a06c68088f",
+  "ports": {
+    "a": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "bore": 16,
+      "outer": 32
+    },
+    "b": {
+      "point": [
+        0,
+        0,
+        26
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "bore": 16,
+      "outer": 24
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 7.105427357601002e-15,
+    "spans_xyz_mm": [
+      32.0,
+      32.0,
+      26.0
+    ],
+    "volume_mm3": 8645.6629827,
+    "paths": {
+      "front": 7,
+      "top": 3,
+      "iso": 18
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "parts.py",
+    "use": "illustration",
+    "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "453a32cae8b5fce8d8a39453c0e7069e940863c5837fb16afc3ffc0525666a31",
+    "front": "cb9ab7e0f656810a51d4e3bc419a0179670025fe31bc7729f966f48416ad6c36",
+    "top": "26221f9f98d39490f92b659f4455238653f7a1a1d47d42d00d806775b404194f",
+    "iso": "f40cd027f14435126813e0417a5e8e82321540b6f698c9c9134ecd82a650277c"
+  }
+}

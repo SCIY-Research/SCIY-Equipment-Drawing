@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1421" height="1421" viewBox="-22.20000 -22.20000 44.40000 44.40000">
+<title>方形空心型材 · top · 示意</title>
+<g id="LINEART" fill="none" stroke="#173d53" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.120000">
+<path id="e0" d="M-20,20L-20,-20"/>
+<path id="e1" d="M-20,20L20,20"/>
+<path id="e2" d="M20,20L20,-20"/>
+<path id="e3" d="M-20,-20L20,-20"/>
+<path id="e4" d="M16,16L-16,16"/>
+<path id="e5" d="M-16,16L-16,-16"/>
+<path id="e6" d="M16,-16L-16,-16"/>
+<path id="e7" d="M16,16L16,-16"/>
+</g>
+</svg>

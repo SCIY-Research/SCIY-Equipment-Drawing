@@ -1,0 +1,57 @@
+{
+  "code": "P58",
+  "name": "法兰流量计",
+  "aliases": "实验设备 电磁流量仪表 flowmeter",
+  "kind": "lab_flowmeter",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "d9b57e35bf63",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 1.965094753586527e-14,
+    "spans_xyz_mm": [
+      152.0,
+      68.0,
+      140.0
+    ],
+    "volume_mm3": 396192.2040092,
+    "paths": {
+      "front": 32,
+      "top": 337,
+      "iso": 61
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "cee3ff75d55bab928aa54375abc6377c7ae0671a13c149c83538a1d8676d19cb",
+    "front": "df5201c9f0fb42bdbe19856d25052fe2d17eeb8c0fe737c425ab80c719c90700",
+    "top": "708ed46cc11bc324df5b858262e5a6d4fbabab77f0c9e50ced73bac62b123507",
+    "iso": "0f0e438bb91827c17d9146151cd65cd9536265719df4d91a7d413e38569211bf"
+  }
+}

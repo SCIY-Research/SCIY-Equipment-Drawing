@@ -1,0 +1,5313 @@
+[
+  {
+    "code": "P01",
+    "name": "透明观察管",
+    "aliases": "管道 直管 玻璃筒",
+    "kind": "tube",
+    "dims": {
+      "od": 54,
+      "id": 44,
+      "h": 120
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "5636e77bd617",
+    "ports": {
+      "a": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "bore": 44,
+        "outer": 54
+      },
+      "b": {
+        "point": [
+          0,
+          0,
+          120
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "bore": 44,
+        "outer": 54
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 2.1760371282653068e-14,
+      "spans_xyz_mm": [
+        54.0,
+        54.0,
+        120.0
+      ],
+      "volume_mm3": 92362.8240155,
+      "paths": {
+        "front": 4,
+        "top": 2,
+        "iso": 10
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "9f41141871e8dc145afa2d2bc97d51967bf4f703cbf0984b419213be4f21e67f",
+      "front": "8bd7f924d87afc01371f698486b9870f972c6f782c05bea590e07d77387fb6ed",
+      "top": "a8d2b8318b6abf0f248a017e28eea084cc6d9bc32d01df80951628bbfb096eb6",
+      "iso": "0337f63d265f062bee25f41da98b0a4480e82440f234d9d6b8b7a2591fe6162f"
+    }
+  },
+  {
+    "name": "透明观察管",
+    "aliases": "管道 直管 玻璃筒",
+    "kind": "tube",
+    "code": "P01-f3f1174b4636",
+    "dims": {
+      "od": 54,
+      "id": 44,
+      "h": 160.0
+    },
+    "parent": "P01",
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "f3f1174b4636",
+    "ports": {
+      "a": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "bore": 44,
+        "outer": 54
+      },
+      "b": {
+        "point": [
+          0,
+          0,
+          160.0
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "bore": 44,
+        "outer": 54
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 2.1760371282653068e-14,
+      "spans_xyz_mm": [
+        54.0,
+        54.0,
+        160.0
+      ],
+      "volume_mm3": 123150.4320207,
+      "paths": {
+        "front": 4,
+        "top": 2,
+        "iso": 10
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "b47b7d10bd1b694301d843d0ad232df4ae2f6b88c87051255a7d1975468e1ecf",
+      "front": "a8b29332af84d0c63633b8016724542e32a86a816db4952714b8175944930fbc",
+      "top": "690e072e2b1a28dc01ecffc2852f56a133d8fff308e9ee76d8ea97230521cca8",
+      "iso": "3338b2fbd60f398dec90b3bd5615a5a1158b153f113bf3e94f0b9e687b6955fa"
+    }
+  },
+  {
+    "code": "P02",
+    "name": "平面密封环",
+    "aliases": "垫片 平垫 环形密封",
+    "kind": "ring",
+    "dims": {
+      "od": 54,
+      "id": 44,
+      "h": 2
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "c1e90994b39f",
+    "ports": {
+      "a": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "bore": 44,
+        "outer": 54
+      },
+      "b": {
+        "point": [
+          0,
+          0,
+          2
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "bore": 44,
+        "outer": 54
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 2.1538326677728037e-14,
+      "spans_xyz_mm": [
+        54.0,
+        54.0,
+        2.0
+      ],
+      "volume_mm3": 1539.3804003,
+      "paths": {
+        "front": 4,
+        "top": 2,
+        "iso": 11
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "0dbccff7adb123cf29710f1a7ded15b09d9bc7574be38859ecef8ba92560a91e",
+      "front": "d07381ce24da0fbb824a2e58d5ca904e8beef3641cc46e0f15644c360aa651b5",
+      "top": "8020d8acc33ceb8d8026b5c5c939e6132d4c117b7ac50686aa45e9cb05dcb6e9",
+      "iso": "ebf0dc56ff76691ca0129b0dab2087355c6e405a9113745cc4306ff0c61e9907"
+    }
+  },
+  {
+    "code": "P03",
+    "name": "六孔法兰",
+    "aliases": "法兰盘 压环 孔阵列",
+    "kind": "flange",
+    "dims": {
+      "od": 90,
+      "id": 44,
+      "h": 10,
+      "pcd": 72,
+      "n": 6,
+      "hole": 7
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "74cfae4029a8",
+    "ports": {
+      "a": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "bore": 44,
+        "outer": 90,
+        "pattern": {
+          "n": 6,
+          "pcd": 72,
+          "hole": 7
+        },
+        "phase_deg": 0
+      },
+      "b": {
+        "point": [
+          0,
+          0,
+          10
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "bore": 44,
+        "outer": 90,
+        "pattern": {
+          "n": 6,
+          "pcd": 72,
+          "hole": 7
+        },
+        "phase_deg": 0
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 4.3298697960381105e-14,
+      "spans_xyz_mm": [
+        90.0,
+        90.0,
+        10.0
+      ],
+      "volume_mm3": 46102.8721914,
+      "paths": {
+        "front": 4,
+        "top": 8,
+        "iso": 29
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "81a39fb8505955cd5838d4bb30da2eb095f02ce3891e7944aaaf730076068a3d",
+      "front": "1d76e451cf86109a53052d2149be1ad879192a3191b5e0ac30838e6f878853e8",
+      "top": "96fe7ad4740ddc225f5294f3ef124e1154ef651a30a1a32e46a4e959c7ee16c1",
+      "iso": "7ef512d976bbdad7b5546d92d982f7f4aaf14908dd24953573644a114d845ddf"
+    }
+  },
+  {
+    "code": "P04",
+    "name": "锥形过渡接头",
+    "aliases": "变径管 接口 管嘴",
+    "kind": "cone",
+    "dims": {
+      "od": 54,
+      "id": 44,
+      "tip": 30,
+      "bore": 20,
+      "h": 36,
+      "land": 7
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "cc96f30d1a23",
+    "ports": {
+      "a": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "bore": 44,
+        "outer": 54
+      },
+      "b": {
+        "point": [
+          0,
+          0,
+          36
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "bore": 20,
+        "outer": 30
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 2.873257187729905e-13,
+      "spans_xyz_mm": [
+        54.0,
+        54.0,
+        36.0
+      ],
+      "volume_mm3": 20923.0070729,
+      "paths": {
+        "front": 10,
+        "top": 3,
+        "iso": 21
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "e9490971766b6f710434c136b9bc5fde13cdc5aeb1d694d4ef53fabadc4fb0cc",
+      "front": "4d1ae5d64fc45ad38e9e6f3d9beeeb957a1d6f9c298828b9cb27c6cc710be2f9",
+      "top": "101756d90d370d441fa8dc1c6f7bdb1b8499aee9d86f77eff6ad0cc23e89c77b",
+      "iso": "3e7db6e7c05ebaac82b2a24b81fb4e9d63f21e54b28923e75ca3904da7c78311"
+    }
+  },
+  {
+    "code": "P05",
+    "name": "连接拉杆",
+    "aliases": "杆件 导向杆",
+    "kind": "rod",
+    "dims": {
+      "od": 6,
+      "h": 156
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "84d11e9a09b1",
+    "ports": {
+      "a": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "bore": 0,
+        "outer": 6
+      },
+      "b": {
+        "point": [
+          0,
+          0,
+          156
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "bore": 0,
+        "outer": 6
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 0.0,
+      "spans_xyz_mm": [
+        6.0,
+        6.0,
+        156.0
+      ],
+      "volume_mm3": 4410.7960856,
+      "paths": {
+        "front": 4,
+        "top": 1,
+        "iso": 7
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "e74d9680ed958fe9d3116b8436f1e812f51971148268898ef15ffd24b84ae2cb",
+      "front": "1df381f2d202fdfb0b4e05c8ac4d0f83d716a73d51038b03868fbd3daaf0c509",
+      "top": "463d619dd9aba61ef6ed491a8bf82fece652176a9593f35bb121a4676a2e5714",
+      "iso": "d1b50c8a637ac545f4ce1a2d0e9e79d5cf914b1e390ee1c6602958d9017c3d44"
+    }
+  },
+  {
+    "name": "连接拉杆",
+    "aliases": "杆件 导向杆",
+    "kind": "rod",
+    "code": "P05-c7a613feb670",
+    "dims": {
+      "od": 6,
+      "h": 196.0
+    },
+    "parent": "P05",
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "c7a613feb670",
+    "ports": {
+      "a": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "bore": 0,
+        "outer": 6
+      },
+      "b": {
+        "point": [
+          0,
+          0,
+          196.0
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "bore": 0,
+        "outer": 6
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 0.0,
+      "spans_xyz_mm": [
+        6.0,
+        6.0,
+        196.0
+      ],
+      "volume_mm3": 5541.7694409,
+      "paths": {
+        "front": 4,
+        "top": 1,
+        "iso": 7
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "457f07ccb07dc3eb54dce348802698ff508bdc0ff7dc0e5de204610e68d24a7c",
+      "front": "2dcc92e382406f5e046d65b5fce59361ff28ebc1552b0f76a914c43b562f7fe3",
+      "top": "7ea06fea38cd4013078d595644b12420fa34fc49c951bab2927666b1441e9aeb",
+      "iso": "f2e343d257335b8bb64ebf678577724a1fb428c90375490ee756eeb95202c8e1"
+    }
+  },
+  {
+    "code": "P06",
+    "name": "拉杆定位套",
+    "aliases": "环套 定位环",
+    "kind": "ring",
+    "dims": {
+      "od": 12,
+      "id": 6,
+      "h": 6
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "d06ea42b6887",
+    "ports": {
+      "a": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "bore": 6,
+        "outer": 12
+      },
+      "b": {
+        "point": [
+          0,
+          0,
+          6
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "bore": 6,
+        "outer": 12
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 2.220446049250313e-14,
+      "spans_xyz_mm": [
+        12.0,
+        12.0,
+        6.0
+      ],
+      "volume_mm3": 508.9380099,
+      "paths": {
+        "front": 4,
+        "top": 2,
+        "iso": 10
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "6e0d490738608c6c5543684a120a243dc938319e3aeaff0457f213ffb564e8e9",
+      "front": "01fbd6d8f6bdb5a433945448508593578791de82dc5c40ae7417de61dd3ce300",
+      "top": "63361d9d64d88f57ce2bbfe3db3a4a6c41c1d56dbfaabdbe74ebbf8c3f18f16c",
+      "iso": "af5130099637afb123b5a472d808149d352860ce99ef783f2c32dcb8df9ee0c8"
+    }
+  },
+  {
+    "code": "P07",
+    "name": "法兰盲板",
+    "aliases": "端盖 六孔封板",
+    "kind": "flange",
+    "dims": {
+      "od": 90,
+      "id": 0,
+      "h": 10,
+      "pcd": 72,
+      "n": 6,
+      "hole": 7
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "c4db8a90b0b0",
+    "ports": {
+      "a": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "bore": 0,
+        "outer": 90,
+        "pattern": {
+          "n": 6,
+          "pcd": 72,
+          "hole": 7
+        },
+        "phase_deg": 0
+      },
+      "b": {
+        "point": [
+          0,
+          0,
+          10
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "bore": 0,
+        "outer": 90,
+        "pattern": {
+          "n": 6,
+          "pcd": 72,
+          "hole": 7
+        },
+        "phase_deg": 0
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 3.885780586188048e-14,
+      "spans_xyz_mm": [
+        90.0,
+        90.0,
+        10.0
+      ],
+      "volume_mm3": 61308.1806348,
+      "paths": {
+        "front": 4,
+        "top": 7,
+        "iso": 25
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "7c8c10b756dd064b98aca0323a5a9bf7afee37eae3ba4d7cd3e2659de9f8a5bc",
+      "front": "6a862210c73b869f7058867b3bfb77d565e2424e02a6646d98d5fa799efe6237",
+      "top": "b7b7c34c2ad508ffa2a4c9d442a69508a3d09729467f3ab7f77d2b197b5602ac",
+      "iso": "918577f6f5bedb3ff2449ffa054c231313a6b9e7cff97e4f5aaedda06cd91e86"
+    }
+  },
+  {
+    "code": "P08",
+    "name": "带肩轴套",
+    "aliases": "滑套 衬套",
+    "kind": "shoulder",
+    "dims": {
+      "od": 32,
+      "id": 16,
+      "tip": 24,
+      "h": 26,
+      "land": 6
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "20a06c68088f",
+    "ports": {
+      "a": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "bore": 16,
+        "outer": 32
+      },
+      "b": {
+        "point": [
+          0,
+          0,
+          26
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "bore": 16,
+        "outer": 24
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 7.105427357601002e-15,
+      "spans_xyz_mm": [
+        32.0,
+        32.0,
+        26.0
+      ],
+      "volume_mm3": 8645.6629827,
+      "paths": {
+        "front": 7,
+        "top": 3,
+        "iso": 18
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "453a32cae8b5fce8d8a39453c0e7069e940863c5837fb16afc3ffc0525666a31",
+      "front": "cb9ab7e0f656810a51d4e3bc419a0179670025fe31bc7729f966f48416ad6c36",
+      "top": "26221f9f98d39490f92b659f4455238653f7a1a1d47d42d00d806775b404194f",
+      "iso": "f40cd027f14435126813e0417a5e8e82321540b6f698c9c9134ecd82a650277c"
+    }
+  },
+  {
+    "code": "P09",
+    "name": "圆形观察窗",
+    "aliases": "视窗 镜片 光学片",
+    "kind": "disk",
+    "dims": {
+      "od": 54,
+      "h": 5
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "bbd5f1ecb449",
+    "ports": {
+      "a": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "bore": 0,
+        "outer": 54
+      },
+      "b": {
+        "point": [
+          0,
+          0,
+          5
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "bore": 0,
+        "outer": 54
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 2.220446049250313e-16,
+      "spans_xyz_mm": [
+        54.0,
+        54.0,
+        5.0
+      ],
+      "volume_mm3": 11451.1052223,
+      "paths": {
+        "front": 4,
+        "top": 1,
+        "iso": 7
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "ee1b297bb207558c0ba0ae9c13a2436ee0ba91c538d50f99e1bd59047f719ec5",
+      "front": "c3aae226c738618ca2c98529692104a3e09a0c63ee4bf1ed1b7e3b10ae27fd3e",
+      "top": "a2b3f63f36a0715ce064edef496854a0c42ab64ee39b1918420231e075a25143",
+      "iso": "83ca295614e4da7cc833340e9b4f4d59a1801656c03705ce90aefac5e1a29c07"
+    }
+  },
+  {
+    "code": "P10",
+    "name": "双凸缘管嘴",
+    "aliases": "接头 宝塔管嘴",
+    "kind": "nipple",
+    "dims": {
+      "od": 20,
+      "id": 12,
+      "h": 46,
+      "lip": 25
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "55161604f2ab",
+    "ports": {
+      "a": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "bore": 12,
+        "outer": 20
+      },
+      "b": {
+        "point": [
+          0,
+          0,
+          46
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "bore": 12,
+        "outer": 20
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 6.550315845288424e-14,
+      "spans_xyz_mm": [
+        25.0,
+        25.0,
+        46.0
+      ],
+      "volume_mm3": 10344.7410095,
+      "paths": {
+        "front": 16,
+        "top": 3,
+        "iso": 26
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "6636a2ace1be1440c0093b34520b6b70ea73057c3bb0a95e236ab7f3dd7c6074",
+      "front": "3e3744f5d0049a202618f228b954724a0d8ddbcfb275fd89b0255b8b478c7550",
+      "top": "2807ae7b3fa176583b4588a1ce00e4ddc0f14f140bf9b51ff9cdc4e31fa264d2",
+      "iso": "b5c0a028b241c2c5db53dcaac68784ad5e850fe3c70ac6b70dbcd4a6de145943"
+    }
+  },
+  {
+    "code": "P11",
+    "name": "四孔安装底板",
+    "aliases": "支架 基板 矩形板",
+    "kind": "plate",
+    "dims": {
+      "x": 140,
+      "y": 86,
+      "h": 9,
+      "px": 112,
+      "py": 58,
+      "hole": 8
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "b9f928c209b0",
+    "ports": {
+      "mount": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "grid": [
+          112,
+          58
+        ],
+        "hole": 8
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 2.220446049250313e-16,
+      "spans_xyz_mm": [
+        140.0,
+        86.0,
+        9.0
+      ],
+      "volume_mm3": 106550.4426315,
+      "paths": {
+        "front": 4,
+        "top": 8,
+        "iso": 21
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "eab427cea08684d3e3c069e576cc956b4e652f80bc73de61bee8f4c36d7c73dc",
+      "front": "e975a5ee21b4057a10d604d7cc6a7bc0a7d07afadde06d43803c19607b7e431b",
+      "top": "7fbec9ba5581a5a9f5623a88ec1254749f09a948c98ece3be17cdb0a24c38e00",
+      "iso": "c3addd01c9d7cf924b5205c116cd33c6ef351c4b2122405cf634f7ed6db32187"
+    }
+  },
+  {
+    "code": "P12",
+    "name": "圆底支撑立柱",
+    "aliases": "支座 支架 立杆",
+    "kind": "stand",
+    "dims": {
+      "od": 70,
+      "tip": 20,
+      "h": 125,
+      "land": 9,
+      "pcd": 48,
+      "n": 4,
+      "hole": 6
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "c59555d3a677",
+    "ports": {
+      "a": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "bore": 0,
+        "outer": 70,
+        "pattern": {
+          "n": 4,
+          "pcd": 48,
+          "hole": 6
+        },
+        "phase_deg": 0
+      },
+      "b": {
+        "point": [
+          0,
+          0,
+          125
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "bore": 0,
+        "outer": 20
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 1.554312234475219e-14,
+      "spans_xyz_mm": [
+        70.0,
+        70.0,
+        125.0
+      ],
+      "volume_mm3": 70060.6577677,
+      "paths": {
+        "front": 7,
+        "top": 6,
+        "iso": 27
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "d5c1d6b66f76116a0e437b3ca44b465554fa828a9cc372c299bee04a103f3dd5",
+      "front": "66cd3021b4c0b3ed062d8ed681653b70a07f57b85c633f3569f1d9c8eec7ffca",
+      "top": "19fcf31a6c94da9e1047d53cbb22164bb16cda8f706b4e3a18b248303d849055",
+      "iso": "c828c0ed67891aa4d0a32d38c5662f9c524b84e531626a95c95f6f441363c947"
+    }
+  },
+  {
+    "code": "P13",
+    "name": "开口圆筒",
+    "aliases": "容器 杯体 储液筒",
+    "kind": "cup",
+    "dims": {
+      "od": 80,
+      "id": 72,
+      "h": 104,
+      "floor": 7,
+      "lip": 88
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "cb3a073d5723",
+    "ports": {
+      "mouth": {
+        "point": [
+          0,
+          0,
+          104
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "bore": 72,
+        "outer": 88
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 1.3322676295501878e-14,
+      "spans_xyz_mm": [
+        88.0,
+        88.0,
+        104.0
+      ],
+      "volume_mm3": 134411.9107105,
+      "paths": {
+        "front": 7,
+        "top": 2,
+        "iso": 14
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "4d73b67221d67501a0c7f8b9b04b8916a89d2206c65ee526475c88ac63ca1038",
+      "front": "e4b9d9d4dfd4fe104295f0e8745f39d06ed9ed6087fd56510e985cc8365ee4a1",
+      "top": "3e68ee102848b7573e06055d15d2bd7b4db59cf999863e7062c1a685062376af",
+      "iso": "88a7810bfed7faa0b4469feac6207f144b7fac02b1367b5494e42740f3ca24f5"
+    }
+  },
+  {
+    "code": "P14",
+    "name": "等径三通",
+    "aliases": "分流管 T形管",
+    "kind": "tee",
+    "dims": {
+      "od": 28,
+      "id": 22,
+      "h": 90,
+      "arm": 45
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "9374c8597cde",
+    "ports": {
+      "a": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "bore": 22,
+        "outer": 28
+      },
+      "b": {
+        "point": [
+          0,
+          0,
+          90
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "bore": 22,
+        "outer": 28
+      },
+      "branch": {
+        "point": [
+          45,
+          0,
+          45.0
+        ],
+        "outward": [
+          1,
+          0,
+          0
+        ],
+        "bore": 22,
+        "outer": 28
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 3.881850396680875e-11,
+      "spans_xyz_mm": [
+        59.0,
+        28.0,
+        90.0
+      ],
+      "volume_mm3": 28040.6256176,
+      "paths": {
+        "front": 12,
+        "top": 6,
+        "iso": 22
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "698238d4c496c6362f5cb702a15663f3844a679ee208b7e50a5bd48d6e970d1c",
+      "front": "0dbd93d7f16774f306553e5b7eeac1e9e7380cdb4b47919bcba6cae1cff2abe2",
+      "top": "1b4d2d1ddb45acb0b0db8acaa0baaf5d07b2ba36a63f6e93cd7f4e47c02be08e",
+      "iso": "95a2e10ba1b2539db12aa518e4550e75fe18f809dc73a92a01f86ab8067a8b35"
+    }
+  },
+  {
+    "code": "P15",
+    "name": "四辐手轮",
+    "aliases": "旋钮 调节轮 阀门",
+    "kind": "wheel",
+    "dims": {
+      "od": 84,
+      "rim": 4,
+      "hub": 21,
+      "id": 9,
+      "h": 16,
+      "spoke": 3
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "9bb9db1c2fe1",
+    "ports": {
+      "shaft": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "bore": 9,
+        "outer": 21
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 3.3861802251067274e-13,
+      "spans_xyz_mm": [
+        84.0,
+        84.0,
+        16.0
+      ],
+      "volume_mm3": 19226.3727983,
+      "paths": {
+        "front": 313,
+        "top": 76,
+        "iso": 37
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "6eabdd38bdbb335fb3d6c1bb4d67f5c9e09f04606384055eeafe21d4c3445ae5",
+      "front": "3ceed3e8fd742dee177767ac1762badc02fc5875c60bebc7532cd7410b8c680f",
+      "top": "76e01e1b9fc726d7a9a5dd5cbafc87f36677e3359b550e0a3c3738ed6c8cdac9",
+      "iso": "f579046750f34c8d0f718c4157c70e313d3fb34e8f3e7ecc27dac6c4e41105e6"
+    }
+  },
+  {
+    "code": "P16",
+    "name": "直角弯管",
+    "aliases": "弯头 90度弯管",
+    "kind": "elbow",
+    "dims": {
+      "od": 28,
+      "id": 22,
+      "radius": 48
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "e31daac060ad",
+    "ports": {
+      "a": {
+        "point": [
+          48,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          -1,
+          0
+        ],
+        "bore": 22,
+        "outer": 28
+      },
+      "b": {
+        "point": [
+          0,
+          48,
+          0
+        ],
+        "outward": [
+          -1,
+          0,
+          0
+        ],
+        "bore": 22,
+        "outer": 28
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 5.218048215738236e-14,
+      "spans_xyz_mm": [
+        62.0,
+        62.0,
+        28.0
+      ],
+      "volume_mm3": 17765.287922,
+      "paths": {
+        "front": 11,
+        "top": 4,
+        "iso": 11
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "parts.py",
+      "use": "illustration",
+      "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "cf24c31f6e1dfa4c2149b6a54499e486811ae88bc5846d756458352dbfd89f91",
+      "front": "1cc10ae63cc39219b7f7dbc07dd689d991c1837a9ea4e00a8782d78a77801cee",
+      "top": "137da6c36f53726ea558c1ea44c7216e8c7e5568a5e152b16c0a8ece75091585",
+      "iso": "6f55be5fe5df4ac41f86242c656e234c2edf398517ec1ca4aed5a9b1b4380ff7"
+    }
+  },
+  {
+    "code": "P17",
+    "name": "六角头螺栓",
+    "aliases": "螺丝 bolt",
+    "kind": "mech_bolt",
+    "dims": {
+      "h": 40
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "f8f5241d6372",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          40
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 3.26139115713886e-12,
+      "max_relative_volume_delta": 6.905587213168474e-14,
+      "spans_xyz_mm": [
+        24.0,
+        20.78461,
+        40.0
+      ],
+      "volume_mm3": 6612.0985324,
+      "paths": {
+        "front": 13,
+        "top": 6,
+        "iso": 17
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "68f8732ad74ffff0c6773a8a4dfbe732a7c14615138c9091172493c0aa31f47b",
+      "front": "9d1e1905e0db448981d4fe3a9380da6b8c8b08a990a41763ec13fc0fe23ff897",
+      "top": "18051c78f5e8821c9b9bd53daea79947d7fbc2b44dafad6006444d77de30889c",
+      "iso": "b0bbffaee38f49cb6c4fb1dd3ace8f4a621ab6c21ad20bbee1eebfcc62f6e3e8"
+    }
+  },
+  {
+    "code": "P18",
+    "name": "内六角圆柱头螺钉",
+    "aliases": "紧固 socket",
+    "kind": "mech_socket",
+    "dims": {
+      "h": 35
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "8314c4fb2144",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          35
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 3.530509218307998e-14,
+      "spans_xyz_mm": [
+        18.0,
+        18.0,
+        35.0
+      ],
+      "volume_mm3": 4221.2279404,
+      "paths": {
+        "front": 7,
+        "top": 7,
+        "iso": 21
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "9951c69366a4e5b817e6bf54f5c4f4dbdf4ce6c439d01f533e04b499bdb7771b",
+      "front": "9caf76e90ee9d1818928ac70258567974d10f250c853afc431673d33a2180e4d",
+      "top": "39e73639ecd3093825453727f49e6058b1fbcb0a41b54b6eeed17606a3a2a25e",
+      "iso": "25d8976331a79ddaf439eddf6cd9865715bb515ebcc70c10cd1bc54c9406fe48"
+    }
+  },
+  {
+    "code": "P19",
+    "name": "六角螺母",
+    "aliases": "螺帽 nut",
+    "kind": "mech_nut",
+    "dims": {
+      "h": 12
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "213a025d3272",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          12
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 7.201350626928615e-12,
+      "max_relative_volume_delta": 4.757305660518796e-13,
+      "spans_xyz_mm": [
+        26.0,
+        22.51666,
+        12.0
+      ],
+      "volume_mm3": 3911.7305303,
+      "paths": {
+        "front": 10,
+        "top": 7,
+        "iso": 16
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "c49b7c038a1cd72dca7e98480bb4a634bb5006269f824abbcbc6bb120fd92ec3",
+      "front": "232cf936e0ff37751575adec722a1b96039bfb8f0f0a8bbc932f4c1c81d22040",
+      "top": "3ecd333b1cf32dd19100687a2842624afc58d3f7a0a1ed1d5e1642c0968aee96",
+      "iso": "9814644bc50271f210bd200d7abd3edff371f21e6f889d3d2f8d483aa875c23a"
+    }
+  },
+  {
+    "code": "P20",
+    "name": "开槽圆螺母",
+    "aliases": "锁紧 locknut",
+    "kind": "mech_locknut",
+    "dims": {
+      "h": 12
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "0072f81a2b06",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          12
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 2.1316282072803006e-14,
+      "max_relative_volume_delta": 8.881784197001252e-14,
+      "spans_xyz_mm": [
+        47.623524,
+        48.0,
+        12.0
+      ],
+      "volume_mm3": 12624.7261375,
+      "paths": {
+        "front": 22,
+        "top": 25,
+        "iso": 53
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "22439fe1f76722a620d78e2bbc1d4c8036400931985394a6ea87318b812396ef",
+      "front": "2b55fae25ed1af28a8ad8d9ca27a9a2844d3bb6c2003cdfc98bdd662eb8a4941",
+      "top": "e6f743bd3473d3d4f73a859cc895c380b651fe631fe5dfa2d7ceeabbcfb8d91a",
+      "iso": "136791c8650d6d5f0e2f65adfbff6e25c1944ebbf7eaa59a0939b010a261d890"
+    }
+  },
+  {
+    "code": "P21",
+    "name": "带孔销轴",
+    "aliases": "铰接 pin",
+    "kind": "mech_pin",
+    "dims": {
+      "h": 50
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "7e4c3d53f89e",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          50
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 6.217248937900877e-15,
+      "spans_xyz_mm": [
+        26.0,
+        26.0,
+        50.0
+      ],
+      "volume_mm3": 11832.8136001,
+      "paths": {
+        "front": 13,
+        "top": 1,
+        "iso": 15
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "7008480b576742365befcc54fe507a40153183fc5af2079cc7a57e7601517bfa",
+      "front": "75744debf6bd2f47d6990ef01fb8c50f339a0b10db27907847fd778a9d775186",
+      "top": "b6e76cbf4040270ae5631a82c910c25b8737ac7ba1e8787ee4040cc41761cc44",
+      "iso": "7bac1c3271a887f4719362129278f2b3e083f2120264a232223a2abb25030621"
+    }
+  },
+  {
+    "code": "P22",
+    "name": "双头台阶轴",
+    "aliases": "传动轴 shaft",
+    "kind": "mech_shaft",
+    "dims": {
+      "h": 100
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "d7b79074d652",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          100
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 4.218847493575595e-15,
+      "spans_xyz_mm": [
+        40.0,
+        40.0,
+        100.0
+      ],
+      "volume_mm3": 57654.5083787,
+      "paths": {
+        "front": 16,
+        "top": 3,
+        "iso": 31
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "524689f23ba34f553004a735725e7f8ad7166b537c9f70a4a1309a172b288bd4",
+      "front": "0f3e84a47d13ebff0ef1841310357ab5bef683e1920f83aa13b19833a3b145a2",
+      "top": "75c0198f8438376d542c6e1b8ba85ad8ca24c81701de096d356ea944ebc135eb",
+      "iso": "67bfcd5f580fa4e9c1b8b1721ca6f1080ecd287b311cec73a45c4a2b2b1cd5bc"
+    }
+  },
+  {
+    "code": "P23",
+    "name": "键槽轴",
+    "aliases": "平键 keyed",
+    "kind": "mech_keyed",
+    "dims": {
+      "h": 80
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "62147fbba41e",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          80
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 8.659739592076221e-15,
+      "spans_xyz_mm": [
+        28.0,
+        28.0,
+        80.0
+      ],
+      "volume_mm3": 47554.5827716,
+      "paths": {
+        "front": 6,
+        "top": 6,
+        "iso": 17
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "2b8c4b3add9c25384b9a0c404e155a7ebfca3e2b190ec3c0906d5a40af5772f4",
+      "front": "57a4a5a3dd100f564e246ab46c368d89afbc53c8059fa5ca2004d69b22ef259a",
+      "top": "1641c1d04d50058f0f1722c2ad895310270beeb64a77042d7d2a6d74645caf4e",
+      "iso": "ecb323222eb0f7d915314e3f6aa1b2357cc34f6c5a096b726ce3b1db1259de5a"
+    }
+  },
+  {
+    "code": "P24",
+    "name": "开口夹紧环",
+    "aliases": "轴环 clamp",
+    "kind": "mech_clamp",
+    "dims": {
+      "h": 18
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "ce46dd31711a",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          18
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 4.405364961712621e-13,
+      "max_relative_volume_delta": 1.8829382497642655e-13,
+      "spans_xyz_mm": [
+        49.95496,
+        50.0,
+        18.0
+      ],
+      "volume_mm3": 23090.6419482,
+      "paths": {
+        "front": 7,
+        "top": 20,
+        "iso": 21
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "282dc48bed848244b27c5679d8409da4f38c1878064442b86a48d77126249a4d",
+      "front": "653fe55c82b944272cf48919c5c342830bd8b0f3425115012b7e2e95f197fd2c",
+      "top": "0aa0dd22cd46ea059f9d3dbf04d4d167d1456a7954572d1b0c683f22f0517751",
+      "iso": "2462b361c61b4f6b88f7b4336e60d3eba9cc61a67e4920618f7f2612d240a46e"
+    }
+  },
+  {
+    "code": "P25",
+    "name": "轴承外圈",
+    "aliases": "滚道 race",
+    "kind": "mech_race",
+    "dims": {
+      "h": 20
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "5a5ca9ce90f2",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          20
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 3.175237850427948e-14,
+      "spans_xyz_mm": [
+        64.0,
+        64.0,
+        20.0
+      ],
+      "volume_mm3": 25006.2830543,
+      "paths": {
+        "front": 4,
+        "top": 2,
+        "iso": 13
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "40f54a3bdc39396aad6321994744e724e45e366c07b99878989470578e409ffc",
+      "front": "e21728adbd2b1428587515f64f228ae3e679c6814e123ffc0e1c06573ca315f6",
+      "top": "9de0f9bf3cf7102234fbe27db18a0e44232bdefb79455946c26cd181ca840a6c",
+      "iso": "66a86ba119248c9c82bdbb3a1a6401848b19789adbff3ffe80b814cacbdc6582"
+    }
+  },
+  {
+    "code": "P26",
+    "name": "四孔菱形轴承座",
+    "aliases": "支座 housing",
+    "kind": "mech_housing",
+    "dims": {
+      "h": 22
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "e7977e48dc55",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          22
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 7.105427357601002e-15,
+      "max_relative_volume_delta": 2.6867397195928788e-14,
+      "spans_xyz_mm": [
+        96.0,
+        96.0,
+        22.0
+      ],
+      "volume_mm3": 51741.8663846,
+      "paths": {
+        "front": 10,
+        "top": 10,
+        "iso": 28
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "0c0b52263e83272fbc7c9d2e9409c2d2b3dbd0d2026ac91dc0486d1a03cc0f6f",
+      "front": "f48ef34830e281574592d5afb471accd2a08c88f44d117f0de86f2062c8a7fd6",
+      "top": "9b39b2580c105f14aab8cf9bd13d553c9ce912a6a35d44a2eab3f92a9e65864f",
+      "iso": "12d75076a5acd084256af37ca604a37c5e53a12c80ec3f45d3f374dccebfae94"
+    }
+  },
+  {
+    "code": "P27",
+    "name": "直齿轮",
+    "aliases": "齿轮 gear",
+    "kind": "mech_gear",
+    "dims": {
+      "h": 16
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "73c5787c97bd",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          16
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 1.7763568394002505e-12,
+      "max_relative_volume_delta": 8.870681966755001e-14,
+      "spans_xyz_mm": [
+        101.910529,
+        101.910529,
+        16.0
+      ],
+      "volume_mm3": 85477.947131,
+      "paths": {
+        "front": 94,
+        "top": 106,
+        "iso": 201
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "6ef3587c48028d3443e4bc052eaebc0704e77265c67b432c107d99f5b6a47ecb",
+      "front": "59e90cdc502039543d93a7b53e3a5a3948da1bdbd5781b1db3c8aef75de8cc10",
+      "top": "a3ab80a5639d158daabf07e5eb6d6b1f43f15a218b7340133d183c6412d765e1",
+      "iso": "0488c43896422a4ae38a782a24a52e3ca4a299c3842598f44c2804dc4d0a6921"
+    }
+  },
+  {
+    "code": "P28",
+    "name": "双槽带轮",
+    "aliases": "皮带轮 pulley",
+    "kind": "mech_pulley",
+    "dims": {
+      "h": 32
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "6c22346fcbbd",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          32
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 1.0516032489249483e-12,
+      "max_relative_volume_delta": 2.537969834293108e-13,
+      "spans_xyz_mm": [
+        60.0,
+        60.0,
+        32.0
+      ],
+      "volume_mm3": 63636.1007911,
+      "paths": {
+        "front": 28,
+        "top": 2,
+        "iso": 30
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "40ccb4b8874b318e87612f1161eddf3e934cc5850bf6483f932d232890e05890",
+      "front": "49f30cee348c44715b0631c109061d9e570c5c0f9146b48c7ffa024df4a9abb0",
+      "top": "61502c3ef8ad91fe6bd2dc744a472269ad106596aecdaafad4df8df399db356d",
+      "iso": "cecbdeb18c5e395bffb435c2be041e39a6e35369320cb77360ca1765cddd5de2"
+    }
+  },
+  {
+    "code": "P29",
+    "name": "法兰半联轴器",
+    "aliases": "传动 coupling",
+    "kind": "mech_coupling",
+    "dims": {
+      "h": 35
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "564691140cee",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          35
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 5.984102102729594e-14,
+      "spans_xyz_mm": [
+        76.0,
+        76.0,
+        35.0
+      ],
+      "volume_mm3": 55909.8772584,
+      "paths": {
+        "front": 10,
+        "top": 10,
+        "iso": 37
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "a9c15a2ddf3821de0daa9c23a1b0a3fb7156f6eb6ee44650b5bbe392a8e775da",
+      "front": "7a3da87cf8304dffc561e3279e246b5303e7116bb538ed188ab25d53a5f86321",
+      "top": "87ec6df3f779ea348732dfd992e5c8e96a4512894b8f2688613b448951cad621",
+      "iso": "b014f324985e0af8969da86d4a1e6e12ddd335d11ac303ae75ae8edcec3291ee"
+    }
+  },
+  {
+    "code": "P30",
+    "name": "槽轮",
+    "aliases": "绳轮 sheave",
+    "kind": "mech_sheave",
+    "dims": {
+      "h": 24
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "56ed39796445",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          24
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 2.7711166694643907e-13,
+      "max_relative_volume_delta": 9.658940314238862e-15,
+      "spans_xyz_mm": [
+        80.0,
+        80.0,
+        24.0
+      ],
+      "volume_mm3": 79833.4157714,
+      "paths": {
+        "front": 10,
+        "top": 8,
+        "iso": 36
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "2f1098dfa09b0133d9382967c02254a074ec63cecc2011357b0a4f3eca5ceffd",
+      "front": "081abf7faa402b446a2f771f6eac0e33d59f67e0dc70902632e4ac835ced0cce",
+      "top": "21bcca2c1691d5214e1f0f070e0b8a1916f68f801e84c4b722e3efcd72c8e7de",
+      "iso": "ea8a8e4f6eaec9500facec7a25cf4ac75671a177a2d4e151fcff4889c8572983"
+    }
+  },
+  {
+    "code": "P31",
+    "name": "偏心凸轮",
+    "aliases": "从动 cam",
+    "kind": "mech_cam",
+    "dims": {
+      "h": 14
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "a34467c9a64d",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          14
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 7.549516567451064e-15,
+      "spans_xyz_mm": [
+        64.0,
+        64.0,
+        14.0
+      ],
+      "volume_mm3": 42223.0052642,
+      "paths": {
+        "front": 4,
+        "top": 2,
+        "iso": 10
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "23cfb114b378fc6dcbf26f67d23a393ffa788b2f93b75fe819856683a5a20294",
+      "front": "5587efee6fd40eba27348b86742ff39529eca41d464c7635499c25286ed658f6",
+      "top": "79c2b9dc5c356dc17a1dc89d1ca6868ff76ba3d456433b4c602c08c2e5cd51cc",
+      "iso": "8c22074f93bd3aba6589ba1d175a5fccfa87ff5481ba6b219d2a854d56394f08"
+    }
+  },
+  {
+    "code": "P32",
+    "name": "直齿齿条",
+    "aliases": "齿轮 rack",
+    "kind": "mech_rack",
+    "dims": {
+      "h": 12
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "2d39abc4748f",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          12
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 2.753353101070388e-13,
+      "max_relative_volume_delta": 8.881784197001252e-16,
+      "spans_xyz_mm": [
+        120.0,
+        20.0,
+        12.0
+      ],
+      "volume_mm3": 23356.8,
+      "paths": {
+        "front": 4,
+        "top": 52,
+        "iso": 70
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "d1b0a743913557a3b8b16e0281dc6685fb346fff7cd85bfffc6788a68ce0cd75",
+      "front": "1437680bafd15180f2280784a358590096ccda43280f0ac5a6b1f6644f347934",
+      "top": "70d1c62708c42404ee82a8ee485348847ec017f9681a9cb9420047907ffd73ab",
+      "iso": "c8d531101c239f8f12242bd45df8b9060da1299db33de425621b24af7ea037fb"
+    }
+  },
+  {
+    "code": "P33",
+    "name": "沉孔导轨",
+    "aliases": "直线 rail",
+    "kind": "mech_rail",
+    "dims": {
+      "h": 14
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "fd7cd683c6bb",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          14
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 1.2212453270876722e-15,
+      "spans_xyz_mm": [
+        130.0,
+        20.0,
+        14.0
+      ],
+      "volume_mm3": 34307.6992927,
+      "paths": {
+        "front": 4,
+        "top": 10,
+        "iso": 18
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "1a7015e1412cbc27eb92d9922d9a57cc0b2c2b4cad2b0544fd049882f4441d26",
+      "front": "ce369f10098a805eef1146d36f2a2ef27106a5f0bf6dacf79cee6726a3a73407",
+      "top": "9f3d00af6c8368abd599fa6e159205705a2a54c52be6752fa2e5f925af61ba95",
+      "iso": "3518557b37f45659bcdf79107eda990db6506f3bea2a10a3affc31ada431116d"
+    }
+  },
+  {
+    "code": "P34",
+    "name": "燕尾滑块",
+    "aliases": "导向 slide",
+    "kind": "mech_slide",
+    "dims": {
+      "h": 24
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "c35453f9c6fe",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          24
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 8.659739592076221e-15,
+      "spans_xyz_mm": [
+        64.0,
+        42.0,
+        24.0
+      ],
+      "volume_mm3": 54144.0,
+      "paths": {
+        "front": 4,
+        "top": 8,
+        "iso": 14
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "3b1402d727917eaca647a7d63430e492fd7b49d5b1bea88415d6aa056b9d7fb0",
+      "front": "f9585fd1ec9cf730df4bcdb12f1931a028586847051e20b82f03ed28269b31e5",
+      "top": "56f90ab0cce28ac9845a7cd6a4f3e331e36a9eb4b6ff4aa976fe571e73d7fb17",
+      "iso": "4fe86490f5c150ab4b0b9a0eb35d32f39bc2b6cc4b0dd67687d6416994b0977a"
+    }
+  },
+  {
+    "code": "P35",
+    "name": "双孔导向座",
+    "aliases": "光轴 guide",
+    "kind": "mech_guide",
+    "dims": {
+      "h": 38
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "768d7b6f8e6d",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          38
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 9.547918011776346e-15,
+      "spans_xyz_mm": [
+        80.0,
+        32.0,
+        38.0
+      ],
+      "volume_mm3": 73403.8958327,
+      "paths": {
+        "front": 4,
+        "top": 6,
+        "iso": 15
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "86961eff2b32e27b4bd3483fe2208ff4541b42e65b4dc9a4b6d8403f3e299c6c",
+      "front": "730d79cd8aafb233533bf5e0481927d7c499440e0dd07afb63991626db882314",
+      "top": "0a7a95569587c72d0a46cee73bbe8a57c4cd22f0e4efa90c020357a2a03f2a2f",
+      "iso": "831a35fceb40ca436e4e755cb3fffa3ce62c8499f548723b59f9705952e2fd42"
+    }
+  },
+  {
+    "code": "P36",
+    "name": "叉形接头",
+    "aliases": "铰链 clevis",
+    "kind": "mech_clevis",
+    "dims": {
+      "h": 48
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "0bd2b95b6f6e",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          48
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 5.551115123125783e-15,
+      "spans_xyz_mm": [
+        36.0,
+        26.0,
+        48.0
+      ],
+      "volume_mm3": 25438.4426315,
+      "paths": {
+        "front": 8,
+        "top": 10,
+        "iso": 25
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "0edd1d5c9db9b320e8e86c7327694201abbc863341916f638e4a2f89519f8d85",
+      "front": "b43c12ff701e10bed263ed3c38c9e25807352149e6fb89e7d3d3de183e5ee06c",
+      "top": "a326dd7e6c2f054771523438aefdc5966941bd3239878675d3458809952dd530",
+      "iso": "5b960dbca1520d1690a0b1d05346809c4cb2435a4fb63be757b70693c5fe32fb"
+    }
+  },
+  {
+    "code": "P37",
+    "name": "长圆孔连杆",
+    "aliases": "槽杆 link",
+    "kind": "mech_link",
+    "dims": {
+      "h": 10
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "147d762711da",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          10
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 4.374278717023117e-14,
+      "spans_xyz_mm": [
+        102.0,
+        26.0,
+        10.0
+      ],
+      "volume_mm3": 19752.9200659,
+      "paths": {
+        "front": 10,
+        "top": 15,
+        "iso": 31
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "327c3085974fbe1f07b68e06bdc8283ae8bc63c365dc38a3777a1516d144c855",
+      "front": "fbfdd5f904ee1ce698cccfe16c82ea8247285ec51920f72123cc30bb9915fd51",
+      "top": "ac6c2e435b06cddcb66201708f46684aa467bfc35837b7c6531abc6f5202b0bb",
+      "iso": "d2ba42d185d8b3d25231a22e85bd9c461b9e4191bac089b89dbbd70bde56403a"
+    }
+  },
+  {
+    "code": "P38",
+    "name": "加筋角座",
+    "aliases": "L型支撑 bracket",
+    "kind": "mech_bracket",
+    "dims": {
+      "h": 50
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "7c68cf0e13d7",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          50
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 1.5765166949677223e-14,
+      "spans_xyz_mm": [
+        72.0,
+        60.0,
+        50.0
+      ],
+      "volume_mm3": 60870.7507218,
+      "paths": {
+        "front": 8,
+        "top": 12,
+        "iso": 26
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "b1f14279dd8bf7a1cdb3635608342512214ce08ae1ed4d35171cc592e9b27f59",
+      "front": "dfed2b2ce660912684832935c97486b4330f042598bf0fe4a25aeaa6d66fb7f0",
+      "top": "d2c4fa5bd861466551787967d75a7e661711b4a8e5942a12055a86085e6264ff",
+      "iso": "2999c63428cf669c076fbf8a639345c9ccadfcb0a30664db4a0f7139bf8c2039"
+    }
+  },
+  {
+    "code": "P39",
+    "name": "槽形型材",
+    "aliases": "槽钢 channel",
+    "kind": "mech_channel",
+    "dims": {
+      "h": 88
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "8fc204915a98",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          88
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 0.0,
+      "spans_xyz_mm": [
+        50.0,
+        30.0,
+        88.0
+      ],
+      "volume_mm3": 44000.0,
+      "paths": {
+        "front": 4,
+        "top": 8,
+        "iso": 14
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "309ade8e9a116c3395652e5f985abe20d41a13b94ecff72a793d01a1c51768e1",
+      "front": "e86ec24799e41cb71baea08699fcea6e2bcb6bbc446a449c2a07b6c56265545c",
+      "top": "d36b110fcdf3912a3474493c69144ff651898bc18a9ff1c35a057d845ca250f4",
+      "iso": "4d1b172c555b723ea8bbd9ba77a1f5063dfc2e75701979ffa786ce1841837808"
+    }
+  },
+  {
+    "code": "P40",
+    "name": "工字型材",
+    "aliases": "工字钢 beam",
+    "kind": "mech_beam",
+    "dims": {
+      "h": 88
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "48225120e608",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          88
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 0.0,
+      "spans_xyz_mm": [
+        40.0,
+        50.0,
+        88.0
+      ],
+      "volume_mm3": 56320.0,
+      "paths": {
+        "front": 4,
+        "top": 12,
+        "iso": 24
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "7a7289ff365dbd74f577808f2fd93d89624cf53cb676118e1060095107345bf4",
+      "front": "4f1b68785f16dd3945b0394b4fc24ceb3090249e73b3ed26c3b609a85dedc495",
+      "top": "ffe21b45d5ea88c358acd192fb4c18bf6da4159b503398f000bba6ea4287947d",
+      "iso": "51ff453b69550c8d85d9c0aa226f6f4ab1b3478d3a241faa094cca5fadc2fa3d"
+    }
+  },
+  {
+    "code": "P41",
+    "name": "方形空心型材",
+    "aliases": "方管 square",
+    "kind": "mech_square",
+    "dims": {
+      "h": 90
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "22fbfa698b67",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          90
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 0.0,
+      "spans_xyz_mm": [
+        40.0,
+        40.0,
+        90.0
+      ],
+      "volume_mm3": 51840.0,
+      "paths": {
+        "front": 4,
+        "top": 8,
+        "iso": 14
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "73ce5682d4929e4f1c8babc30f1baaebb4afb9d15075798bab8158f40832a6fc",
+      "front": "ed2921afd443c52e0b3620f22a507f80dcff2b6a54624661aa3577b240d89fd4",
+      "top": "c8d61d7cf6bf219f17bfc1ba979360d1982217a8fe6c4d6553758a7ceb70860c",
+      "iso": "c5c874c932c0c2ef99a6f6b33ea890c2590b28ba5f8efa3207a9e5e35ee916ec"
+    }
+  },
+  {
+    "code": "P42",
+    "name": "多孔工作台",
+    "aliases": "安装板 table",
+    "kind": "mech_table",
+    "dims": {
+      "h": 10
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "22e5000adf27",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          10
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 1.4432899320127035e-15,
+      "spans_xyz_mm": [
+        120.0,
+        80.0,
+        10.0
+      ],
+      "volume_mm3": 88460.1776314,
+      "paths": {
+        "front": 4,
+        "top": 19,
+        "iso": 54
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "b706bdc1a17fac964916e8c3a0a3cdc3cfdcddc3bfa938b563f44520904ac95f",
+      "front": "a92908e44a29c402a98869363ae36b636bbd804d391aeb97ed1b87d4f1a18a42",
+      "top": "8cbe12abaaa446d21a7c72fe1e1d5ec7eb3b535a98a399091e96c434ce6a7e38",
+      "iso": "6320927193112bd54fe25cd116295a18384ae31e406421ee0750d90fa911d64b"
+    }
+  },
+  {
+    "code": "P43",
+    "name": "方形视窗压框",
+    "aliases": "方形法兰 frame",
+    "kind": "mech_frame",
+    "dims": {
+      "h": 9
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "1ce58b2127dc",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          9
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 1.5543122344752192e-15,
+      "spans_xyz_mm": [
+        90.0,
+        90.0,
+        9.0
+      ],
+      "volume_mm3": 37729.1152795,
+      "paths": {
+        "front": 4,
+        "top": 16,
+        "iso": 40
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "d08c65136bc7564cc5f5db94374825f4889a0c2787957c06e2bfc162a2088da3",
+      "front": "4ef2b534330e98c95848ab67475b58556ac2a1968777727a9150dd0488c6a9ad",
+      "top": "1fdcec11f9fea9a9085106be2c8abc0213561b49e37d67d9bedc440864997f9e",
+      "iso": "a6064c5e3f6221d79fe7cfeda1f81ddc691ec5dd4cc270e8b6323b7648abaa49"
+    }
+  },
+  {
+    "code": "P44",
+    "name": "带颈漏斗",
+    "aliases": "实验容器 funnel",
+    "kind": "mech_funnel",
+    "dims": {
+      "h": 76
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "f9bc55e35353",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          76
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 1.1027623258996755e-11,
+      "max_relative_volume_delta": 9.282574708890934e-13,
+      "spans_xyz_mm": [
+        90.0,
+        90.0,
+        76.0
+      ],
+      "volume_mm3": 33476.8113166,
+      "paths": {
+        "front": 10,
+        "top": 3,
+        "iso": 21
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "46ff6e64460912389a561254fb395fc59b1d9230e85dc8051403ef07378799c3",
+      "front": "bad881f68cbf6449368ab69a4ab1f7fcf00dc05e417a5ce9c71fda1039473b5b",
+      "top": "c79bd1961337bcfb022ec71b12e139e8ef13520907d8076fdb49e733227ae5a1",
+      "iso": "11a39e93fcc2c8e2140469e9e088352727e98958c284649012cc027cc2a03a0b"
+    }
+  },
+  {
+    "code": "P45",
+    "name": "六叶平桨",
+    "aliases": "搅拌叶轮 impeller",
+    "kind": "mech_impeller",
+    "dims": {
+      "h": 32
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "30628a531177",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          32
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 1.0444978215673473e-12,
+      "max_relative_volume_delta": 2.7466917629226373e-13,
+      "spans_xyz_mm": [
+        104.0,
+        92.066642,
+        32.0
+      ],
+      "volume_mm3": 34867.2722342,
+      "paths": {
+        "front": 26,
+        "top": 20,
+        "iso": 53
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "2ee38f567e1dc5ff242919e30baba0d0eddecb0def78bd1a191f27da84e68c4d",
+      "front": "9af92698f64c3a7e9ec207ea1a0b5bdf5dbb0a1754aca26926fde67a55e74283",
+      "top": "7a9fe85e9bfa20f1dbf92f3b282298cfa82db17e171228fbb2e189c0f9403ca1",
+      "iso": "cf43b81ce41aed394ab2f06ff7778a1d5a32b4954dc62bec8cb31ba9c6199df1"
+    }
+  },
+  {
+    "code": "P46",
+    "name": "环形密封圈",
+    "aliases": "O形圈 oring",
+    "kind": "mech_oring",
+    "dims": {
+      "h": 6
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "8a12d4d12189",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          6
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 4.107825191113079e-14,
+      "spans_xyz_mm": [
+        54.0,
+        54.0,
+        6.0
+      ],
+      "volume_mm3": 4263.6691013,
+      "paths": {
+        "front": 6,
+        "top": 2,
+        "iso": 4
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "f20a185b67a1433f75b9aa033b395d3f23734d2558cd6f01d3c1fadde2171ab2",
+      "front": "a5839a0501ab140ea32cf6fc44a0079d0d7fb71bf36b473f59fb325bef394e5f",
+      "top": "4d933e4c4d4c253099d667ca16192424d93374eb4dab842ac843e4e0abcf3c63",
+      "iso": "c8212b8641d661534d8f1c22b5882667bc1fec8074fc8dfe930bf9e6a12b069c"
+    }
+  },
+  {
+    "code": "P47",
+    "name": "迷宫密封套",
+    "aliases": "防尘 labyrinth",
+    "kind": "mech_labyrinth",
+    "dims": {
+      "h": 32
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "ca20a99633cf",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          32
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 1.3988810110276972e-14,
+      "spans_xyz_mm": [
+        52.0,
+        52.0,
+        32.0
+      ],
+      "volume_mm3": 35135.5722377,
+      "paths": {
+        "front": 34,
+        "top": 2,
+        "iso": 48
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "6c4fea8ddd4d446a073ee785e67892a5b6bc585cb94331f0e193bb204bae0a05",
+      "front": "eb0a9c645844909a14fc9e057c6d72a24ed2f13d09d9490278c6707bd44d4b34",
+      "top": "3eabbe4c3cad388bc5b747b24f9a430043aa74d58f799f2476d14e4132f082e1",
+      "iso": "24b56bdfda31f53b4700081b0dbb23175567d033270b3cc4d9d90bef74a09215"
+    }
+  },
+  {
+    "code": "P48",
+    "name": "散热器底座",
+    "aliases": "散热片 sink",
+    "kind": "mech_sink",
+    "dims": {
+      "h": 32
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "b86cee562bb9",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      },
+      "top": {
+        "point": [
+          0,
+          0,
+          32
+        ],
+        "outward": [
+          0,
+          0,
+          1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 0.0,
+      "spans_xyz_mm": [
+        84.0,
+        60.0,
+        32.0
+      ],
+      "volume_mm3": 72360.0,
+      "paths": {
+        "front": 40,
+        "top": 58,
+        "iso": 90
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "mechanical.py",
+      "use": "illustration",
+      "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "624604e7e6b29f64a433a86142b9d2cf70d077c6e59e19ac91ef19731babf879",
+      "front": "bacac39e2751279bd20e9631414c9946e4ef6711d720901bb01573afa0bd0001",
+      "top": "b2850cab264672fbdb73d676c12ff658a88e224fdc9a56a54905a0d523e162ff",
+      "iso": "e997d7cd8ee243b37af0a2811c3c67cd0f4f78fb59c82731fc3594d52de066a8"
+    }
+  },
+  {
+    "code": "P49",
+    "name": "高速摄像机",
+    "aliases": "实验设备 高速相机光学镜头 camera",
+    "kind": "lab_camera",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "bfd5ca3a99cd",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 8.881784197001252e-15,
+      "spans_xyz_mm": [
+        108.0,
+        191.0,
+        99.0
+      ],
+      "volume_mm3": 1266431.9602315,
+      "paths": {
+        "front": 22,
+        "top": 44,
+        "iso": 122
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "5bf777338c583c813d7c3f857ca56cecfa023f061189ca89814d3882d1941b1f",
+      "front": "de47d34e67be8b6471fde50fd84d14ce9619c5907c5659b1023fd731c4f6e140",
+      "top": "ab0ab5090e245732257cbb08ca069477cd9a75b3a8aa4ce32efa6e6ef73be2be",
+      "iso": "6d57109090166453aa4822499ba77d788aa7367eb64a8a62770d8c62c44f433e"
+    }
+  },
+  {
+    "code": "P50",
+    "name": "工业相机",
+    "aliases": "实验设备 机器视觉 cmos",
+    "kind": "lab_cmos",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "031bba616bd0",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 4.218847493575595e-15,
+      "spans_xyz_mm": [
+        50.0,
+        94.0,
+        60.0
+      ],
+      "volume_mm3": 166861.7221091,
+      "paths": {
+        "front": 10,
+        "top": 21,
+        "iso": 43
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "9726e8bf885fb645ee44f3c3c8fcab319ab66f3de94d27a1b7ce9290bcd62d39",
+      "front": "0817e179e93f431a0a92362efdb83ee778a39da0b70e82db05f84cc98f583a6e",
+      "top": "09e9982a36394e69656e99e29126d362b217df511e0c9c0882e3e7a3cff9a51b",
+      "iso": "4a6f3bb0fffd8f422aeff6120b28fbcaa9a4e54dfc56cd721e6f2da5979c6960"
+    }
+  },
+  {
+    "code": "P51",
+    "name": "环形补光灯",
+    "aliases": "实验设备 LED光源 light",
+    "kind": "lab_light",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "ea8c2746a532",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 1.6431300764452317e-14,
+      "spans_xyz_mm": [
+        118.0,
+        100.0,
+        15.0
+      ],
+      "volume_mm3": 80742.5989091,
+      "paths": {
+        "front": 10,
+        "top": 6,
+        "iso": 29
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "8253b6def1b07e5d63092b231fb047e476f5255c33c152e7302353487f057e1d",
+      "front": "a4fe083ea6df3cc60ae60c3abaaf8e24683e2a21ae814c09fff6aee29adf9232",
+      "top": "f8a348a38fc0c9c7c72df02deb9ff09dacd933989c7c0f18871d3d1693ba2566",
+      "iso": "56acd1e07d13e0299ecda3d93cbafee6986170464bc493d275861bbcc94626a4"
+    }
+  },
+  {
+    "code": "P52",
+    "name": "数据采集器",
+    "aliases": "实验设备 采集卡多通道 daq",
+    "kind": "lab_daq",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "8a12efe07e96",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 2.886579864025407e-15,
+      "spans_xyz_mm": [
+        164.0,
+        99.0,
+        51.0
+      ],
+      "volume_mm3": 670734.8482899,
+      "paths": {
+        "front": 46,
+        "top": 39,
+        "iso": 202
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "359b5583c68e3dd8d800a9c228c9ff50da4469fc548655074f28e311ca66cc71",
+      "front": "341a5e2065cd4b44e199d53ccbb4af334b74abef8536a11de9c64f16071b9e2f",
+      "top": "2ea47945d1c43b7e4ece6330885e847ecb8ed935be95d0eb15037d52ab1cbe33",
+      "iso": "80fca1b92f310d247eb7cc9bd9dff1d3a5f836de6acc1f89927da6c212e97c68"
+    }
+  },
+  {
+    "code": "P53",
+    "name": "数字示波器",
+    "aliases": "实验设备 波形显示屏 scope",
+    "kind": "lab_scope",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "d0255e4d75bf",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 2.220446049250313e-16,
+      "spans_xyz_mm": [
+        220.0,
+        100.0,
+        151.0
+      ],
+      "volume_mm3": 2477087.7245809,
+      "paths": {
+        "front": 44,
+        "top": 46,
+        "iso": 189
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "c9bc7cbb627ab0c60937b6ea6e738d2340ca68825fe87329be37662d3e91fe98",
+      "front": "c7c2938a561663b5b4a7b50a9af7d573db28b4b6487f550e63abf9c041e173c4",
+      "top": "8a217f709e62b0fc34c09d8572f62ac6010048fb7e3aff1ce7148df9e9f2fffa",
+      "iso": "0f2f37b3f25373abd2ebf8ce30f63b4dfda38a83fd2fa93e85c4064f2d163fe6"
+    }
+  },
+  {
+    "code": "P54",
+    "name": "台式直流电源",
+    "aliases": "实验设备 电源模块 supply",
+    "kind": "lab_supply",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "d4f795a3a05e",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 6.661338147750939e-16,
+      "spans_xyz_mm": [
+        118.0,
+        160.0,
+        105.0
+      ],
+      "volume_mm3": 1785539.5831993,
+      "paths": {
+        "front": 30,
+        "top": 33,
+        "iso": 125
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "eb2c0886a3a9f4015288fd38f34125dd73d77f28e7ebfa404c54a703d2e12f55",
+      "front": "c82da1ff52b8722bba8cd7373fedff9969f355b54a0eb2c244f21c4f8d6f6ec9",
+      "top": "e6463e9cad5025784a896ff48f2ac6d0ecb756aa7ca82d8ca2b384d5bde8b0fb",
+      "iso": "cd9f111270ae2194a860259cb84d870bb86da731d11a18610f6ff39323276040"
+    }
+  },
+  {
+    "code": "P55",
+    "name": "指针压力表",
+    "aliases": "实验设备 压力计 gauge",
+    "kind": "lab_gauge",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "6de208d8efd9",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 2.984279490192421e-13,
+      "max_relative_volume_delta": 2.0574930648109557e-09,
+      "spans_xyz_mm": [
+        82.0,
+        30.25833,
+        104.0
+      ],
+      "volume_mm3": 133077.0081219,
+      "paths": {
+        "front": 27,
+        "top": 50,
+        "iso": 107
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "6ab3e5f176d4ab3422e6ff139fbab1f3e84b4d39414a35b0c62ae1a93027d5b8",
+      "front": "59a881eb5fa0bfcbd1930e99995685ad29ca95a35ec5086027e568d8c29d1006",
+      "top": "6abf9d00767838785dc115899e3efc173c02544da118f124279dac0e1acecd5e",
+      "iso": "0dbb50a70d80eb3119f87234af37217809bec9e511f670baa75d541ea273e0a1"
+    }
+  },
+  {
+    "code": "P56",
+    "name": "数显压力变送器",
+    "aliases": "实验设备 压力传感器 transmitter",
+    "kind": "lab_transmitter",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "82c2d7f2ba4d",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 1.4654943925052066e-14,
+      "spans_xyz_mm": [
+        75.0,
+        55.0,
+        85.0
+      ],
+      "volume_mm3": 120852.6668655,
+      "paths": {
+        "front": 38,
+        "top": 23,
+        "iso": 55
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "e73f2ed39b3bd6d67a13714aa6b3d515527adc7dcde0da7e541e4e14702f99a6",
+      "front": "1d6199afffc37562c696ee53e6691dc160da5431ff2b49c4ba8c3551086bcdec",
+      "top": "f262d6c567ce184b69269aef42670e10084ca13f56f11c5931460b3b32f39621",
+      "iso": "796a23faaf110ae35d61a6229bb7943b71a425619bc04ae7c84231052f867613"
+    }
+  },
+  {
+    "code": "P57",
+    "name": "插入式温度探头",
+    "aliases": "实验设备 热电偶 probe",
+    "kind": "lab_probe",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "338998b94ddb",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 7.201350626928615e-12,
+      "max_relative_volume_delta": 6.816769371198461e-14,
+      "spans_xyz_mm": [
+        26.0,
+        22.51666,
+        163.0
+      ],
+      "volume_mm3": 22298.7242399,
+      "paths": {
+        "front": 22,
+        "top": 9,
+        "iso": 39
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "51c7ccb5c2fafb8eacba6b342e9684cccbd3f7af38b748866eba82459cf1f37f",
+      "front": "65b03457c8e9cb611e8836afd12356be61baddb82f8fe4d50d7dd4b452128a58",
+      "top": "9f25d99c1fdabedc933fd8573a1cdbd99b69d4d737e4afef93d983c1cf6816e1",
+      "iso": "60af20b04fb44147553ab18f7e2bc7cc94e1b6ee86c85bfa525f643658415d2b"
+    }
+  },
+  {
+    "code": "P58",
+    "name": "法兰流量计",
+    "aliases": "实验设备 电磁流量仪表 flowmeter",
+    "kind": "lab_flowmeter",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "d9b57e35bf63",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 1.965094753586527e-14,
+      "spans_xyz_mm": [
+        152.0,
+        68.0,
+        140.0
+      ],
+      "volume_mm3": 396192.2040092,
+      "paths": {
+        "front": 32,
+        "top": 337,
+        "iso": 61
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "cee3ff75d55bab928aa54375abc6377c7ae0671a13c149c83538a1d8676d19cb",
+      "front": "df5201c9f0fb42bdbe19856d25052fe2d17eeb8c0fe737c425ab80c719c90700",
+      "top": "708ed46cc11bc324df5b858262e5a6d4fbabab77f0c9e50ced73bac62b123507",
+      "iso": "0f0e438bb91827c17d9146151cd65cd9536265719df4d91a7d413e38569211bf"
+    }
+  },
+  {
+    "code": "P59",
+    "name": "手柄球阀",
+    "aliases": "实验设备 阀门 ballvalve",
+    "kind": "lab_ballvalve",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "8c39277ced82",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 5.261623781116498e-08,
+      "spans_xyz_mm": [
+        145.0,
+        48.0,
+        67.0
+      ],
+      "volume_mm3": 140979.4649816,
+      "paths": {
+        "front": 44,
+        "top": 39,
+        "iso": 66
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "a8acbfbe44783a41152ed8a90905f11328aec206930d7af4ad8709bdb6339439",
+      "front": "e06479f57b0eb12991e994380477802014a1cefa1d8e4c1cbb583baef6739cfe",
+      "top": "8c36b0435144dd6fe1cdaf3ca1b550716545dfe9ca55c232710ae13290d63c0d",
+      "iso": "7cc8201b81d632800214925c07f1ee6487717e7eb8c9dbb78cd30d6c172d60f8"
+    }
+  },
+  {
+    "code": "P60",
+    "name": "手轮截止阀",
+    "aliases": "实验设备 阀门 globe",
+    "kind": "lab_globe",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "077d915bb7be",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 2.010946964503546e-12,
+      "spans_xyz_mm": [
+        140.0,
+        84.0,
+        112.0
+      ],
+      "volume_mm3": 270575.7769121,
+      "paths": {
+        "front": 354,
+        "top": 104,
+        "iso": 92
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "50b4b70fb3237efdd913fe57bc519daee7a39fa3c9c8c43427b93960d0ed1006",
+      "front": "422b8725f02f70904acf7a43e3ef986b88985e4d49a3c737c069c5f7d734176f",
+      "top": "d8cc66b51a705527e1c1021abc8083114a311dbd0aae3c539fd55e92ab127bd3",
+      "iso": "9fd81c66eb1d87567b873ea7e2310e1a1420e6f6646c14f0bbba6bd584e5e5ab"
+    }
+  },
+  {
+    "code": "P61",
+    "name": "卧式离心泵",
+    "aliases": "实验设备 水泵 pump",
+    "kind": "lab_pump",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "20424a0c017f",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 1.199040866595169e-14,
+      "spans_xyz_mm": [
+        212.5,
+        94.0,
+        132.0
+      ],
+      "volume_mm3": 762579.667831,
+      "paths": {
+        "front": 78,
+        "top": 96,
+        "iso": 139
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "0d817202182eaa241dff3245ab8b600932edf1c83bf6651ed2e2dbc11ceb5272",
+      "front": "ac2bb9787513dacbe33d64afd3dae3f584ed03de7e515837ff542dd9c8f70b1e",
+      "top": "fb9100f6b24e836ec02da7dbb0c688aa60221ca8287812fde00237c4da62bf96",
+      "iso": "e07627378ce967902e44d9b95fe78d58212c5adb282a6b5e4fa73b9e2b2fda45"
+    }
+  },
+  {
+    "code": "P62",
+    "name": "蠕动泵",
+    "aliases": "实验设备 软管泵 peristaltic",
+    "kind": "lab_peristaltic",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "6c69ffbb9764",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 6.439293542825908e-15,
+      "spans_xyz_mm": [
+        120.0,
+        129.0,
+        92.0
+      ],
+      "volume_mm3": 1065052.8492435,
+      "paths": {
+        "front": 26,
+        "top": 38,
+        "iso": 92
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "92fdafdb3af9e0bce584db6bd0d1e86fd1e012938286bba97b42070b24350cfb",
+      "front": "e5172d0108dd090017351562b62106e6fb5bf93222556d21a9404d1f26a45a74",
+      "top": "9ff78e9ac5601051e22a30e0be35b66c095a8184ca4f2c833f2129dc39fba6b6",
+      "iso": "0fd4995444ae868729f36444e84cdb8895873c0e96f95c5529c7f3772f2ee00a"
+    }
+  },
+  {
+    "code": "P63",
+    "name": "双缸隔膜泵",
+    "aliases": "实验设备 真空泵 diaphragm",
+    "kind": "lab_diaphragm",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "d3f9d39b2af6",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 1.7541523789077473e-14,
+      "spans_xyz_mm": [
+        152.0,
+        96.0,
+        109.0
+      ],
+      "volume_mm3": 685924.6513043,
+      "paths": {
+        "front": 44,
+        "top": 29,
+        "iso": 77
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "d644a77af2c1fef1e7b83644d5b80b1711df676a9cae078a683b9fcc8022e215",
+      "front": "84b511e0ef4862e017efed42192eeea5e7d908548958b7d79ced0f8090f676fe",
+      "top": "2fee55d91ad11b0480574c0f6fc601291ec99a4f9dc7dd9972c8e69018eba2d6",
+      "iso": "1cd8d7e07b1cbebbd5df72c2a64da34ca54cd0cbc3061dae3dcd03b0acc61002"
+    }
+  },
+  {
+    "code": "P64",
+    "name": "散热筋电机",
+    "aliases": "实验设备 驱动马达 motor",
+    "kind": "lab_motor",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "1470eb0055b5",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 3.3306690738754696e-14,
+      "spans_xyz_mm": [
+        127.0,
+        77.0,
+        76.0
+      ],
+      "volume_mm3": 292969.0267993,
+      "paths": {
+        "front": 68,
+        "top": 84,
+        "iso": 122
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "b460db381760cb96acb821d7ad8b60fef5cf40bfbdfedad58426da2bda60807b",
+      "front": "3866297ece13ae37aab1a2d2440222b9551adb29532eaa124ba70889f5079bcd",
+      "top": "34acb6e0912e263d05b1d0d3210527cbcb2ffe2f6149d30f9ad0d83b56a32ef7",
+      "iso": "9df022a7746a78717221c9241d77d20d2e1ec001f54113bcb8b3d9959575a67c"
+    }
+  },
+  {
+    "code": "P65",
+    "name": "电动搅拌器",
+    "aliases": "实验设备 顶置搅拌机 stirrer",
+    "kind": "lab_stirrer",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "2c00b2a8ecdd",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 2.886579864025407e-15,
+      "spans_xyz_mm": [
+        126.0,
+        104.0,
+        227.0
+      ],
+      "volume_mm3": 283279.944299,
+      "paths": {
+        "front": 35,
+        "top": 29,
+        "iso": 87
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "50b34a9fec58bd2fc58a5cc9b6cbb34fe8335fda4f65abebda041b2fe51419af",
+      "front": "612b7bb6071a0a4033b28cca25c6f1cfbcafc06def8e46692e19d44227c42f05",
+      "top": "18e55c84102395da31e9c9d743f9b47514a78729becd35dc354c2e473eae9b15",
+      "iso": "52e8907543331f32615e2cc369da4826895ffbc7fb7805512dfa1dd152f9758e"
+    }
+  },
+  {
+    "code": "P66",
+    "name": "直线气缸",
+    "aliases": "实验设备 气动缸 actuator",
+    "kind": "lab_actuator",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "e6a621497016",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 1.709743457922741e-14,
+      "spans_xyz_mm": [
+        64.0,
+        54.0,
+        177.0
+      ],
+      "volume_mm3": 277315.8152435,
+      "paths": {
+        "front": 24,
+        "top": 10,
+        "iso": 69
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "0b197d5018c761c764dda06293266168cd8227103696d257846e3be31c98d3db",
+      "front": "366f8263b9597b361f1db519a611bf3092688153884df0cfc23672825cfa97f9",
+      "top": "7c298be335e2bfb5271a3275d4e6a38f30e587ec65db2a6a8af592c776b6eddd",
+      "iso": "74881687bbf2887f5e19fad98f9e8d90b5debe413eedeb62d492c17cb61a194f"
+    }
+  },
+  {
+    "code": "P67",
+    "name": "磁力搅拌台",
+    "aliases": "实验设备 加热板 hotplate",
+    "kind": "lab_hotplate",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "089d3ac8ea0a",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 6.661338147750939e-15,
+      "spans_xyz_mm": [
+        140.0,
+        152.0,
+        62.0
+      ],
+      "volume_mm3": 999912.3805948,
+      "paths": {
+        "front": 28,
+        "top": 28,
+        "iso": 81
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "697b5c2c88cc0f321dffc70b127ae831e0d7785832ecbf553647ccf692bcaca2",
+      "front": "f361dd69963b459b992c7e5df63e8ec3e3ef43ceccad8759013cad35fcecc464",
+      "top": "f4277c6280de82f86c2f23392c53ec1fa7e3c70cbd793079b407206f384cb678",
+      "iso": "6b100154ec904f9bdc1acf153e69044cb2ac8a7366bc4a5ce4b3b5a77ff06857"
+    }
+  },
+  {
+    "code": "P68",
+    "name": "电子天平",
+    "aliases": "实验设备 称量 balance",
+    "kind": "lab_balance",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "31a176682d76",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 5.995204332975845e-15,
+      "spans_xyz_mm": [
+        140.0,
+        168.0,
+        52.0
+      ],
+      "volume_mm3": 786157.7074699,
+      "paths": {
+        "front": 26,
+        "top": 19,
+        "iso": 59
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "959d8bcbcf2a5f1ae4021e6bca938fbc5ae70e7219566e15e4707ec646051f42",
+      "front": "5e892c560e6e3c3da3365bb24a8f41e25ace0bff5ab176df8b9f03bc2f83c670",
+      "top": "d5e84f9e84b6964a92a9e09b03717f1d11919af0395d55035a6223e5a02b663b",
+      "iso": "36c18aae0a97f1056f9aebef0624401aad995ff85baceb9cc3188c05111fa909"
+    }
+  },
+  {
+    "code": "P69",
+    "name": "微量离心机",
+    "aliases": "实验设备 离心分离 centrifuge",
+    "kind": "lab_centrifuge",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "28d0427bfea9",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 9.992007221626409e-16,
+      "spans_xyz_mm": [
+        150.0,
+        164.0,
+        94.0
+      ],
+      "volume_mm3": 1898862.3210733,
+      "paths": {
+        "front": 31,
+        "top": 24,
+        "iso": 80
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "ec358c3ba46493cba9fb880d85b716bbcdb2347d7bacb22712392eae567ec01d",
+      "front": "d4d96afe2169ba9aec3ff2e93d98d976acfb7b27fd98438fefebabb463569faa",
+      "top": "c2cd25efd37aa344a0325a81cd99ea67718bae182153c341108de64b7d435194",
+      "iso": "4fa5b05156dbef6451ef5a26388c326cdbdaf5f6534f3e205c0b61c3104447f1"
+    }
+  },
+  {
+    "code": "P70",
+    "name": "超声清洗槽",
+    "aliases": "实验设备 清洗机 bath",
+    "kind": "lab_bath",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "2876068d2971",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 6.661338147750939e-16,
+      "spans_xyz_mm": [
+        180.0,
+        129.0,
+        100.0
+      ],
+      "volume_mm3": 906736.1897329,
+      "paths": {
+        "front": 25,
+        "top": 27,
+        "iso": 75
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "c5b632c9a9e3309a066d6868869752cca7e3bf516d01891b48de019d54a99e21",
+      "front": "59de5d0a59fa7d9877a567be9c13db8e0289123fc108a93da00f5e1c7ff5039d",
+      "top": "7b55a1ed3fc6d0acbe03094787aa2bd368f38b8e598ece84c590bb627a478b46",
+      "iso": "f70c4d5381129d48f7563359f7a10f3e46f495e37d0e4e2af149f03e509f5e45"
+    }
+  },
+  {
+    "code": "P71",
+    "name": "干燥箱",
+    "aliases": "实验设备 烘箱恒温箱 oven",
+    "kind": "lab_oven",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "cf701abf6c1f",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 2.220446049250313e-16,
+      "spans_xyz_mm": [
+        180.0,
+        151.5,
+        185.0
+      ],
+      "volume_mm3": 4593129.7343065,
+      "paths": {
+        "front": 60,
+        "top": 26,
+        "iso": 141
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "860ff28fb7e2e1ddfad0f46b0a9275993a29cf9612e7ae8eac6f970451373e4e",
+      "front": "d0c8ffc9dae2acc16c4dc06c25ad03ff3a34eba3c7e3b93457b8ba53568a1251",
+      "top": "46273e540d3bd9732e7fe1a4e8180718f69a3631b86668b2aa6d778897df45b5",
+      "iso": "05130406601f2774dfc43536e6800778315c5ce3c098dd7f227794c8e90a0cf3"
+    }
+  },
+  {
+    "code": "P72",
+    "name": "涡旋混合器",
+    "aliases": "实验设备 振荡器 vortex",
+    "kind": "lab_vortex",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "918ed7d7d76f",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 1.4654943925052066e-14,
+      "spans_xyz_mm": [
+        98.0,
+        101.0,
+        98.0
+      ],
+      "volume_mm3": 452131.3781698,
+      "paths": {
+        "front": 19,
+        "top": 18,
+        "iso": 56
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "374474b1e1977fd509742d58bcab9f535ba63d864ea93ef028ea3fd71fb96f99",
+      "front": "02c050c6f7dec3dd77a975b1ca58eb0cd7706548a8eb55a03c579777396e6b74",
+      "top": "02ce926edb1700b2fba0b99aae7aa1d2dca4f7d3be82755a38692c199658804c",
+      "iso": "835b1c2e8faa4fc7dc53e524dbb5ff67025c4f69e51a70f324e421c2eb6cdd04"
+    }
+  },
+  {
+    "code": "P73",
+    "name": "锥形瓶",
+    "aliases": "实验设备 三角瓶 flask",
+    "kind": "lab_flask",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "361751f3d25b",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 2.6219026949547697e-12,
+      "spans_xyz_mm": [
+        92.0,
+        92.0,
+        130.0
+      ],
+      "volume_mm3": 90332.3079635,
+      "paths": {
+        "front": 13,
+        "top": 3,
+        "iso": 24
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "4332e0ddae9b8c6acbe2aa873d0b6326c4781bc1d39715aff8ad0f214e13b48e",
+      "front": "015fd926e3542990116c9ac5d13ecf11d83529834efb13bbf5a521b95ad99f1d",
+      "top": "c76158789c9b28f306c9e0f80be5ee84fef82fb550bf02c641522b8fa8f4e24c",
+      "iso": "095b012dd6774d51e47ac8f21df161600f26b822ad6140c05ea61dc270e4113b"
+    }
+  },
+  {
+    "code": "P74",
+    "name": "带座量筒",
+    "aliases": "实验设备 量具 graduate",
+    "kind": "lab_graduate",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "7a2498742158",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 6.494360604847316e-12,
+      "max_relative_volume_delta": 2.070565940925917e-13,
+      "spans_xyz_mm": [
+        70.0,
+        60.621778,
+        166.0
+      ],
+      "volume_mm3": 78424.9356871,
+      "paths": {
+        "front": 72,
+        "top": 12,
+        "iso": 153
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "765c9dc83877bc68f35eadfccc801b4f84e1d42cc8a8fa468929c2df4af0c45a",
+      "front": "022bd4c3b29cf9ff404995df4dba5cdc9073f60871ebe6082b6cdde1b4fe16f1",
+      "top": "866c75e2f8f69b3fac2fd9d09d1027d022663ecb4ef772ed7f2236b3f0e539f1",
+      "iso": "3c3b21a2aefe76f8550d7def7f319f9cef5aaaa862505182ad34e7b67efdb777"
+    }
+  },
+  {
+    "code": "P75",
+    "name": "螺口试剂瓶",
+    "aliases": "实验设备 储液瓶 bottle",
+    "kind": "lab_bottle",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "d949eb6f3ea5",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 2.2870594307278225e-14,
+      "spans_xyz_mm": [
+        78.0,
+        78.0,
+        132.0
+      ],
+      "volume_mm3": 499725.402979,
+      "paths": {
+        "front": 82,
+        "top": 62,
+        "iso": 142
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "9a60f8d8f652a1788e54592a5c9f6f6f2c84e68f096bdceae6b0bff93ec95036",
+      "front": "a61da329c277c140e310d2ed8106987039b7f77e5d054f5262a68a6b4faabeef",
+      "top": "90c86aa8582df35527fdfdd9b37ae3773f3783b4d482c37233e0a3af4ccae323",
+      "iso": "36dc0224d3d36d5090747c5c2e4d2d52fd50d0fd654302ce434a1709d00f426b"
+    }
+  },
+  {
+    "code": "P76",
+    "name": "双口储液罐",
+    "aliases": "实验设备 罐体 tank",
+    "kind": "lab_tank",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "d617809f1e09",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 2.220446049250313e-14,
+      "spans_xyz_mm": [
+        126.0,
+        141.0,
+        163.0
+      ],
+      "volume_mm3": 1527276.8326132,
+      "paths": {
+        "front": 24,
+        "top": 8,
+        "iso": 50
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "6e45d8eb7d8b7e0863b02ced6d2a57e67ba6e396ed4e30ff5addf84b69c6fda5",
+      "front": "c2efe2c24e3db6e795607da11138e00b005fbea9b1cf5fa0faa66f5d78ab9d7c",
+      "top": "21663fb25adb253e003333d2935a4db42d487ec390a9cdc197417adc7f60d15b",
+      "iso": "cbf05caf53b97895b3e50d3a7090cb0c6a3070edbc6fc0b6286ccdf4c0dd0c54"
+    }
+  },
+  {
+    "code": "P77",
+    "name": "双层试管架",
+    "aliases": "实验设备 试管支架 rack",
+    "kind": "lab_rack",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "7896dd8a3472",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 4.440892098500626e-15,
+      "spans_xyz_mm": [
+        150.0,
+        65.0,
+        71.0
+      ],
+      "volume_mm3": 144170.4440785,
+      "paths": {
+        "front": 12,
+        "top": 14,
+        "iso": 63
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "275ec41694f0926a22af5c36061cced319843392c9ee93d2906be79a38967c17",
+      "front": "10106259451d2effc13d0ec17c8cfaeccc3f4d130e3af90baf3d70eb7a1c0ea8",
+      "top": "c09a64054a3f0ac854b77fe415d299722fa445d572f25bd3c1b6a00e3bf85b2c",
+      "iso": "e15ba55b3f5558e10640da2f7c2303f84f12ec0ba3603d689b4be49c6893f72e"
+    }
+  },
+  {
+    "code": "P78",
+    "name": "光学升降台",
+    "aliases": "实验设备 光学平台位移台 stage",
+    "kind": "lab_stage",
+    "dims": {
+      "scale": 1
+    },
+    "unit": "mm",
+    "status": "geometry-checked",
+    "revision": "1.0.0",
+    "key": "3dee265632ef",
+    "ports": {
+      "base": {
+        "point": [
+          0,
+          0,
+          0
+        ],
+        "outward": [
+          0,
+          0,
+          -1
+        ],
+        "role": "datum"
+      }
+    },
+    "audit": {
+      "max_bbox_delta_mm": 0.0,
+      "max_relative_volume_delta": 6.661338147750939e-16,
+      "spans_xyz_mm": [
+        158.0,
+        100.0,
+        36.0
+      ],
+      "volume_mm3": 325246.0522042,
+      "paths": {
+        "front": 16,
+        "top": 30,
+        "iso": 63
+      }
+    },
+    "origin": {
+      "type": "project-parametric",
+      "source": "lab.py",
+      "use": "illustration",
+      "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+      "external_geometry": false,
+      "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+    },
+    "hashes": {
+      "step": "9fb45ab7b89aa39e039decbf6328f184d9afcabc4d5d09a0e0acf0e86edaff96",
+      "front": "d62eee06aded1f27edcc835bb57562ee1a5c1b09f7fe06a69a3c0e94bf98b445",
+      "top": "9d410eadee5badca61c77bd04734dc4c941b6275961b700a5276692b7b5f9b43",
+      "iso": "2b1995294adda1a0f287d1195648427815bd5baeebebe2b0b93ec64dd8d9df45"
+    }
+  }
+]

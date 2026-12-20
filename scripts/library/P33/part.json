@@ -1,0 +1,70 @@
+{
+  "code": "P33",
+  "name": "沉孔导轨",
+  "aliases": "直线 rail",
+  "kind": "mech_rail",
+  "dims": {
+    "h": 14
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "fd7cd683c6bb",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        14
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 1.2212453270876722e-15,
+    "spans_xyz_mm": [
+      130.0,
+      20.0,
+      14.0
+    ],
+    "volume_mm3": 34307.6992927,
+    "paths": {
+      "front": 4,
+      "top": 10,
+      "iso": 18
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "1a7015e1412cbc27eb92d9922d9a57cc0b2c2b4cad2b0544fd049882f4441d26",
+    "front": "ce369f10098a805eef1146d36f2a2ef27106a5f0bf6dacf79cee6726a3a73407",
+    "top": "9f3d00af6c8368abd599fa6e159205705a2a54c52be6752fa2e5f925af61ba95",
+    "iso": "3518557b37f45659bcdf79107eda990db6506f3bea2a10a3affc31ada431116d"
+  }
+}

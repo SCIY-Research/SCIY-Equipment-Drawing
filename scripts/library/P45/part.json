@@ -1,0 +1,70 @@
+{
+  "code": "P45",
+  "name": "六叶平桨",
+  "aliases": "搅拌叶轮 impeller",
+  "kind": "mech_impeller",
+  "dims": {
+    "h": 32
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "30628a531177",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        32
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 1.0444978215673473e-12,
+    "max_relative_volume_delta": 2.7466917629226373e-13,
+    "spans_xyz_mm": [
+      104.0,
+      92.066642,
+      32.0
+    ],
+    "volume_mm3": 34867.2722342,
+    "paths": {
+      "front": 26,
+      "top": 20,
+      "iso": 53
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "2ee38f567e1dc5ff242919e30baba0d0eddecb0def78bd1a191f27da84e68c4d",
+    "front": "9af92698f64c3a7e9ec207ea1a0b5bdf5dbb0a1754aca26926fde67a55e74283",
+    "top": "7a9fe85e9bfa20f1dbf92f3b282298cfa82db17e171228fbb2e189c0f9403ca1",
+    "iso": "cf43b81ce41aed394ab2f06ff7778a1d5a32b4954dc62bec8cb31ba9c6199df1"
+  }
+}

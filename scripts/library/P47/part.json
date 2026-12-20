@@ -1,0 +1,70 @@
+{
+  "code": "P47",
+  "name": "迷宫密封套",
+  "aliases": "防尘 labyrinth",
+  "kind": "mech_labyrinth",
+  "dims": {
+    "h": 32
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "ca20a99633cf",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        32
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 1.3988810110276972e-14,
+    "spans_xyz_mm": [
+      52.0,
+      52.0,
+      32.0
+    ],
+    "volume_mm3": 35135.5722377,
+    "paths": {
+      "front": 34,
+      "top": 2,
+      "iso": 48
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "6c4fea8ddd4d446a073ee785e67892a5b6bc585cb94331f0e193bb204bae0a05",
+    "front": "eb0a9c645844909a14fc9e057c6d72a24ed2f13d09d9490278c6707bd44d4b34",
+    "top": "3eabbe4c3cad388bc5b747b24f9a430043aa74d58f799f2476d14e4132f082e1",
+    "iso": "24b56bdfda31f53b4700081b0dbb23175567d033270b3cc4d9d90bef74a09215"
+  }
+}

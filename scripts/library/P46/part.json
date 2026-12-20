@@ -1,0 +1,70 @@
+{
+  "code": "P46",
+  "name": "环形密封圈",
+  "aliases": "O形圈 oring",
+  "kind": "mech_oring",
+  "dims": {
+    "h": 6
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "8a12d4d12189",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        6
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 4.107825191113079e-14,
+    "spans_xyz_mm": [
+      54.0,
+      54.0,
+      6.0
+    ],
+    "volume_mm3": 4263.6691013,
+    "paths": {
+      "front": 6,
+      "top": 2,
+      "iso": 4
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "f20a185b67a1433f75b9aa033b395d3f23734d2558cd6f01d3c1fadde2171ab2",
+    "front": "a5839a0501ab140ea32cf6fc44a0079d0d7fb71bf36b473f59fb325bef394e5f",
+    "top": "4d933e4c4d4c253099d667ca16192424d93374eb4dab842ac843e4e0abcf3c63",
+    "iso": "c8212b8641d661534d8f1c22b5882667bc1fec8074fc8dfe930bf9e6a12b069c"
+  }
+}

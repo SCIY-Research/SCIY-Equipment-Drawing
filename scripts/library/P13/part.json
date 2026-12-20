@@ -1,0 +1,62 @@
+{
+  "code": "P13",
+  "name": "开口圆筒",
+  "aliases": "容器 杯体 储液筒",
+  "kind": "cup",
+  "dims": {
+    "od": 80,
+    "id": 72,
+    "h": 104,
+    "floor": 7,
+    "lip": 88
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "cb3a073d5723",
+  "ports": {
+    "mouth": {
+      "point": [
+        0,
+        0,
+        104
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "bore": 72,
+      "outer": 88
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 1.3322676295501878e-14,
+    "spans_xyz_mm": [
+      88.0,
+      88.0,
+      104.0
+    ],
+    "volume_mm3": 134411.9107105,
+    "paths": {
+      "front": 7,
+      "top": 2,
+      "iso": 14
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "parts.py",
+    "use": "illustration",
+    "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "4d73b67221d67501a0c7f8b9b04b8916a89d2206c65ee526475c88ac63ca1038",
+    "front": "e4b9d9d4dfd4fe104295f0e8745f39d06ed9ed6087fd56510e985cc8365ee4a1",
+    "top": "3e68ee102848b7573e06055d15d2bd7b4db59cf999863e7062c1a685062376af",
+    "iso": "88a7810bfed7faa0b4469feac6207f144b7fac02b1367b5494e42740f3ca24f5"
+  }
+}

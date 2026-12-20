@@ -1,0 +1,57 @@
+{
+  "code": "P66",
+  "name": "直线气缸",
+  "aliases": "实验设备 气动缸 actuator",
+  "kind": "lab_actuator",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "e6a621497016",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 1.709743457922741e-14,
+    "spans_xyz_mm": [
+      64.0,
+      54.0,
+      177.0
+    ],
+    "volume_mm3": 277315.8152435,
+    "paths": {
+      "front": 24,
+      "top": 10,
+      "iso": 69
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "0b197d5018c761c764dda06293266168cd8227103696d257846e3be31c98d3db",
+    "front": "366f8263b9597b361f1db519a611bf3092688153884df0cfc23672825cfa97f9",
+    "top": "7c298be335e2bfb5271a3275d4e6a38f30e587ec65db2a6a8af592c776b6eddd",
+    "iso": "74881687bbf2887f5e19fad98f9e8d90b5debe413eedeb62d492c17cb61a194f"
+  }
+}

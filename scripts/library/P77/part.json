@@ -1,0 +1,57 @@
+{
+  "code": "P77",
+  "name": "双层试管架",
+  "aliases": "实验设备 试管支架 rack",
+  "kind": "lab_rack",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "7896dd8a3472",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 4.440892098500626e-15,
+    "spans_xyz_mm": [
+      150.0,
+      65.0,
+      71.0
+    ],
+    "volume_mm3": 144170.4440785,
+    "paths": {
+      "front": 12,
+      "top": 14,
+      "iso": 63
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "275ec41694f0926a22af5c36061cced319843392c9ee93d2906be79a38967c17",
+    "front": "10106259451d2effc13d0ec17c8cfaeccc3f4d130e3af90baf3d70eb7a1c0ea8",
+    "top": "c09a64054a3f0ac854b77fe415d299722fa445d572f25bd3c1b6a00e3bf85b2c",
+    "iso": "e15ba55b3f5558e10640da2f7c2303f84f12ec0ba3603d689b4be49c6893f72e"
+  }
+}

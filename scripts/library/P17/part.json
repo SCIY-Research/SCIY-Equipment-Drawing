@@ -1,0 +1,70 @@
+{
+  "code": "P17",
+  "name": "六角头螺栓",
+  "aliases": "螺丝 bolt",
+  "kind": "mech_bolt",
+  "dims": {
+    "h": 40
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "f8f5241d6372",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        40
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 3.26139115713886e-12,
+    "max_relative_volume_delta": 6.905587213168474e-14,
+    "spans_xyz_mm": [
+      24.0,
+      20.78461,
+      40.0
+    ],
+    "volume_mm3": 6612.0985324,
+    "paths": {
+      "front": 13,
+      "top": 6,
+      "iso": 17
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "68f8732ad74ffff0c6773a8a4dfbe732a7c14615138c9091172493c0aa31f47b",
+    "front": "9d1e1905e0db448981d4fe3a9380da6b8c8b08a990a41763ec13fc0fe23ff897",
+    "top": "18051c78f5e8821c9b9bd53daea79947d7fbc2b44dafad6006444d77de30889c",
+    "iso": "b0bbffaee38f49cb6c4fb1dd3ace8f4a621ab6c21ad20bbee1eebfcc62f6e3e8"
+  }
+}

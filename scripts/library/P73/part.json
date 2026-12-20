@@ -1,0 +1,57 @@
+{
+  "code": "P73",
+  "name": "锥形瓶",
+  "aliases": "实验设备 三角瓶 flask",
+  "kind": "lab_flask",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "361751f3d25b",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 2.6219026949547697e-12,
+    "spans_xyz_mm": [
+      92.0,
+      92.0,
+      130.0
+    ],
+    "volume_mm3": 90332.3079635,
+    "paths": {
+      "front": 13,
+      "top": 3,
+      "iso": 24
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "4332e0ddae9b8c6acbe2aa873d0b6326c4781bc1d39715aff8ad0f214e13b48e",
+    "front": "015fd926e3542990116c9ac5d13ecf11d83529834efb13bbf5a521b95ad99f1d",
+    "top": "c76158789c9b28f306c9e0f80be5ee84fef82fb550bf02c641522b8fa8f4e24c",
+    "iso": "095b012dd6774d51e47ac8f21df161600f26b822ad6140c05ea61dc270e4113b"
+  }
+}

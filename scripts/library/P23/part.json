@@ -1,0 +1,70 @@
+{
+  "code": "P23",
+  "name": "键槽轴",
+  "aliases": "平键 keyed",
+  "kind": "mech_keyed",
+  "dims": {
+    "h": 80
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "62147fbba41e",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        80
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 8.659739592076221e-15,
+    "spans_xyz_mm": [
+      28.0,
+      28.0,
+      80.0
+    ],
+    "volume_mm3": 47554.5827716,
+    "paths": {
+      "front": 6,
+      "top": 6,
+      "iso": 17
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "2b8c4b3add9c25384b9a0c404e155a7ebfca3e2b190ec3c0906d5a40af5772f4",
+    "front": "57a4a5a3dd100f564e246ab46c368d89afbc53c8059fa5ca2004d69b22ef259a",
+    "top": "1641c1d04d50058f0f1722c2ad895310270beeb64a77042d7d2a6d74645caf4e",
+    "iso": "ecb323222eb0f7d915314e3f6aa1b2357cc34f6c5a096b726ce3b1db1259de5a"
+  }
+}

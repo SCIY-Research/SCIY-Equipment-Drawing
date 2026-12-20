@@ -1,0 +1,57 @@
+{
+  "code": "P52",
+  "name": "数据采集器",
+  "aliases": "实验设备 采集卡多通道 daq",
+  "kind": "lab_daq",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "8a12efe07e96",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 2.886579864025407e-15,
+    "spans_xyz_mm": [
+      164.0,
+      99.0,
+      51.0
+    ],
+    "volume_mm3": 670734.8482899,
+    "paths": {
+      "front": 46,
+      "top": 39,
+      "iso": 202
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "359b5583c68e3dd8d800a9c228c9ff50da4469fc548655074f28e311ca66cc71",
+    "front": "341a5e2065cd4b44e199d53ccbb4af334b74abef8536a11de9c64f16071b9e2f",
+    "top": "2ea47945d1c43b7e4ece6330885e847ecb8ed935be95d0eb15037d52ab1cbe33",
+    "iso": "80fca1b92f310d247eb7cc9bd9dff1d3a5f836de6acc1f89927da6c212e97c68"
+  }
+}

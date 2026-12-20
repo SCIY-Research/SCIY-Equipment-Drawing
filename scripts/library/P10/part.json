@@ -1,0 +1,75 @@
+{
+  "code": "P10",
+  "name": "双凸缘管嘴",
+  "aliases": "接头 宝塔管嘴",
+  "kind": "nipple",
+  "dims": {
+    "od": 20,
+    "id": 12,
+    "h": 46,
+    "lip": 25
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "55161604f2ab",
+  "ports": {
+    "a": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "bore": 12,
+      "outer": 20
+    },
+    "b": {
+      "point": [
+        0,
+        0,
+        46
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "bore": 12,
+      "outer": 20
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 6.550315845288424e-14,
+    "spans_xyz_mm": [
+      25.0,
+      25.0,
+      46.0
+    ],
+    "volume_mm3": 10344.7410095,
+    "paths": {
+      "front": 16,
+      "top": 3,
+      "iso": 26
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "parts.py",
+    "use": "illustration",
+    "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "6636a2ace1be1440c0093b34520b6b70ea73057c3bb0a95e236ab7f3dd7c6074",
+    "front": "3e3744f5d0049a202618f228b954724a0d8ddbcfb275fd89b0255b8b478c7550",
+    "top": "2807ae7b3fa176583b4588a1ce00e4ddc0f14f140bf9b51ff9cdc4e31fa264d2",
+    "iso": "b5c0a028b241c2c5db53dcaac68784ad5e850fe3c70ac6b70dbcd4a6de145943"
+  }
+}

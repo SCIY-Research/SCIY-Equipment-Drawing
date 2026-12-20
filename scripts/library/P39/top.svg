@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1421" height="909" viewBox="-27.75000 -17.75000 55.50000 35.50000">
+<title>槽形型材 · top · 示意</title>
+<g id="LINEART" fill="none" stroke="#173d53" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.150000">
+<path id="e0" d="M-25,15L-25,-15"/>
+<path id="e1" d="M-25,15L25,15"/>
+<path id="e2" d="M-25,-15L-20,-15"/>
+<path id="e3" d="M25,15L25,-15"/>
+<path id="e4" d="M20,-15L25,-15"/>
+<path id="e5" d="M20,10L20,-15"/>
+<path id="e6" d="M20,10L-20,10"/>
+<path id="e7" d="M-20,10L-20,-15"/>
+</g>
+</svg>

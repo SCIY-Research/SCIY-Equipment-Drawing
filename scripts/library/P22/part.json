@@ -1,0 +1,70 @@
+{
+  "code": "P22",
+  "name": "双头台阶轴",
+  "aliases": "传动轴 shaft",
+  "kind": "mech_shaft",
+  "dims": {
+    "h": 100
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "d7b79074d652",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        100
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 4.218847493575595e-15,
+    "spans_xyz_mm": [
+      40.0,
+      40.0,
+      100.0
+    ],
+    "volume_mm3": 57654.5083787,
+    "paths": {
+      "front": 16,
+      "top": 3,
+      "iso": 31
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "524689f23ba34f553004a735725e7f8ad7166b537c9f70a4a1309a172b288bd4",
+    "front": "0f3e84a47d13ebff0ef1841310357ab5bef683e1920f83aa13b19833a3b145a2",
+    "top": "75c0198f8438376d542c6e1b8ba85ad8ca24c81701de096d356ea944ebc135eb",
+    "iso": "67bfcd5f580fa4e9c1b8b1721ca6f1080ecd287b311cec73a45c4a2b2b1cd5bc"
+  }
+}

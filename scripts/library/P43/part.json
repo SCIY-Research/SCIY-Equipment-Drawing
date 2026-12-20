@@ -1,0 +1,70 @@
+{
+  "code": "P43",
+  "name": "方形视窗压框",
+  "aliases": "方形法兰 frame",
+  "kind": "mech_frame",
+  "dims": {
+    "h": 9
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "1ce58b2127dc",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        9
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 1.5543122344752192e-15,
+    "spans_xyz_mm": [
+      90.0,
+      90.0,
+      9.0
+    ],
+    "volume_mm3": 37729.1152795,
+    "paths": {
+      "front": 4,
+      "top": 16,
+      "iso": 40
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "d08c65136bc7564cc5f5db94374825f4889a0c2787957c06e2bfc162a2088da3",
+    "front": "4ef2b534330e98c95848ab67475b58556ac2a1968777727a9150dd0488c6a9ad",
+    "top": "1fdcec11f9fea9a9085106be2c8abc0213561b49e37d67d9bedc440864997f9e",
+    "iso": "a6064c5e3f6221d79fe7cfeda1f81ddc691ec5dd4cc270e8b6323b7648abaa49"
+  }
+}

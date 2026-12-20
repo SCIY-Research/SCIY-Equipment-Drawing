@@ -16,3 +16,11 @@ temp/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Generated local work
+__pycache__/
+*.py[cod]
+.venv/
+scripts/work/
+scripts/audit/
+work/

@@ -1,0 +1,57 @@
+{
+  "code": "P57",
+  "name": "插入式温度探头",
+  "aliases": "实验设备 热电偶 probe",
+  "kind": "lab_probe",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "338998b94ddb",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 7.201350626928615e-12,
+    "max_relative_volume_delta": 6.816769371198461e-14,
+    "spans_xyz_mm": [
+      26.0,
+      22.51666,
+      163.0
+    ],
+    "volume_mm3": 22298.7242399,
+    "paths": {
+      "front": 22,
+      "top": 9,
+      "iso": 39
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "51c7ccb5c2fafb8eacba6b342e9684cccbd3f7af38b748866eba82459cf1f37f",
+    "front": "65b03457c8e9cb611e8836afd12356be61baddb82f8fe4d50d7dd4b452128a58",
+    "top": "9f25d99c1fdabedc933fd8573a1cdbd99b69d4d737e4afef93d983c1cf6816e1",
+    "iso": "60af20b04fb44147553ab18f7e2bc7cc94e1b6ee86c85bfa525f643658415d2b"
+  }
+}

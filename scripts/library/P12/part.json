@@ -1,0 +1,84 @@
+{
+  "code": "P12",
+  "name": "圆底支撑立柱",
+  "aliases": "支座 支架 立杆",
+  "kind": "stand",
+  "dims": {
+    "od": 70,
+    "tip": 20,
+    "h": 125,
+    "land": 9,
+    "pcd": 48,
+    "n": 4,
+    "hole": 6
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "c59555d3a677",
+  "ports": {
+    "a": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "bore": 0,
+      "outer": 70,
+      "pattern": {
+        "n": 4,
+        "pcd": 48,
+        "hole": 6
+      },
+      "phase_deg": 0
+    },
+    "b": {
+      "point": [
+        0,
+        0,
+        125
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "bore": 0,
+      "outer": 20
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 1.554312234475219e-14,
+    "spans_xyz_mm": [
+      70.0,
+      70.0,
+      125.0
+    ],
+    "volume_mm3": 70060.6577677,
+    "paths": {
+      "front": 7,
+      "top": 6,
+      "iso": 27
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "parts.py",
+    "use": "illustration",
+    "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "d5c1d6b66f76116a0e437b3ca44b465554fa828a9cc372c299bee04a103f3dd5",
+    "front": "66cd3021b4c0b3ed062d8ed681653b70a07f57b85c633f3569f1d9c8eec7ffca",
+    "top": "19fcf31a6c94da9e1047d53cbb22164bb16cda8f706b4e3a18b248303d849055",
+    "iso": "c828c0ed67891aa4d0a32d38c5662f9c524b84e531626a95c95f6f441363c947"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "code": "P62",
+  "name": "蠕动泵",
+  "aliases": "实验设备 软管泵 peristaltic",
+  "kind": "lab_peristaltic",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "6c69ffbb9764",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 6.439293542825908e-15,
+    "spans_xyz_mm": [
+      120.0,
+      129.0,
+      92.0
+    ],
+    "volume_mm3": 1065052.8492435,
+    "paths": {
+      "front": 26,
+      "top": 38,
+      "iso": 92
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "92fdafdb3af9e0bce584db6bd0d1e86fd1e012938286bba97b42070b24350cfb",
+    "front": "e5172d0108dd090017351562b62106e6fb5bf93222556d21a9404d1f26a45a74",
+    "top": "9ff78e9ac5601051e22a30e0be35b66c095a8184ca4f2c833f2129dc39fba6b6",
+    "iso": "0fd4995444ae868729f36444e84cdb8895873c0e96f95c5529c7f3772f2ee00a"
+  }
+}

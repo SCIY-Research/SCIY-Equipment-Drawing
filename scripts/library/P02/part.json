@@ -1,0 +1,74 @@
+{
+  "code": "P02",
+  "name": "平面密封环",
+  "aliases": "垫片 平垫 环形密封",
+  "kind": "ring",
+  "dims": {
+    "od": 54,
+    "id": 44,
+    "h": 2
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "c1e90994b39f",
+  "ports": {
+    "a": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "bore": 44,
+      "outer": 54
+    },
+    "b": {
+      "point": [
+        0,
+        0,
+        2
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "bore": 44,
+      "outer": 54
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 2.1538326677728037e-14,
+    "spans_xyz_mm": [
+      54.0,
+      54.0,
+      2.0
+    ],
+    "volume_mm3": 1539.3804003,
+    "paths": {
+      "front": 4,
+      "top": 2,
+      "iso": 11
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "parts.py",
+    "use": "illustration",
+    "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "0dbccff7adb123cf29710f1a7ded15b09d9bc7574be38859ecef8ba92560a91e",
+    "front": "d07381ce24da0fbb824a2e58d5ca904e8beef3641cc46e0f15644c360aa651b5",
+    "top": "8020d8acc33ceb8d8026b5c5c939e6132d4c117b7ac50686aa45e9cb05dcb6e9",
+    "iso": "ebf0dc56ff76691ca0129b0dab2087355c6e405a9113745cc4306ff0c61e9907"
+  }
+}

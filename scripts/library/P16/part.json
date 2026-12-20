@@ -1,0 +1,74 @@
+{
+  "code": "P16",
+  "name": "直角弯管",
+  "aliases": "弯头 90度弯管",
+  "kind": "elbow",
+  "dims": {
+    "od": 28,
+    "id": 22,
+    "radius": 48
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "e31daac060ad",
+  "ports": {
+    "a": {
+      "point": [
+        48,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        -1,
+        0
+      ],
+      "bore": 22,
+      "outer": 28
+    },
+    "b": {
+      "point": [
+        0,
+        48,
+        0
+      ],
+      "outward": [
+        -1,
+        0,
+        0
+      ],
+      "bore": 22,
+      "outer": 28
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 5.218048215738236e-14,
+    "spans_xyz_mm": [
+      62.0,
+      62.0,
+      28.0
+    ],
+    "volume_mm3": 17765.287922,
+    "paths": {
+      "front": 11,
+      "top": 4,
+      "iso": 11
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "parts.py",
+    "use": "illustration",
+    "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "cf24c31f6e1dfa4c2149b6a54499e486811ae88bc5846d756458352dbfd89f91",
+    "front": "1cc10ae63cc39219b7f7dbc07dd689d991c1837a9ea4e00a8782d78a77801cee",
+    "top": "137da6c36f53726ea558c1ea44c7216e8c7e5568a5e152b16c0a8ece75091585",
+    "iso": "6f55be5fe5df4ac41f86242c656e234c2edf398517ec1ca4aed5a9b1b4380ff7"
+  }
+}

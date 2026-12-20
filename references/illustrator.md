@@ -1,4 +1,4 @@
-# Illustrator Vectorization And Export v1.1
+# Illustrator Vectorization And Export
 
 ## Line Trace Starting Point
 
@@ -18,7 +18,7 @@ Image Trace commonly represents visible black lines as closed filled contours. T
 
 ## Do Not Re-Trace For Coloring
 
-The previous workflow of independently tracing a color master can change geometry and is **not** the authoritative coloring method in v1.1.
+The previous workflow of independently tracing a color master can change geometry and is **not** the authoritative coloring method.
 
 After line geometry is approved:
 

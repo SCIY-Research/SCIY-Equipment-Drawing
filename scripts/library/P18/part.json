@@ -1,0 +1,70 @@
+{
+  "code": "P18",
+  "name": "内六角圆柱头螺钉",
+  "aliases": "紧固 socket",
+  "kind": "mech_socket",
+  "dims": {
+    "h": 35
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "8314c4fb2144",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        35
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 3.530509218307998e-14,
+    "spans_xyz_mm": [
+      18.0,
+      18.0,
+      35.0
+    ],
+    "volume_mm3": 4221.2279404,
+    "paths": {
+      "front": 7,
+      "top": 7,
+      "iso": 21
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "9951c69366a4e5b817e6bf54f5c4f4dbdf4ce6c439d01f533e04b499bdb7771b",
+    "front": "9caf76e90ee9d1818928ac70258567974d10f250c853afc431673d33a2180e4d",
+    "top": "39e73639ecd3093825453727f49e6058b1fbcb0a41b54b6eeed17606a3a2a25e",
+    "iso": "25d8976331a79ddaf439eddf6cd9865715bb515ebcc70c10cd1bc54c9406fe48"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "code": "P60",
+  "name": "手轮截止阀",
+  "aliases": "实验设备 阀门 globe",
+  "kind": "lab_globe",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "077d915bb7be",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 2.010946964503546e-12,
+    "spans_xyz_mm": [
+      140.0,
+      84.0,
+      112.0
+    ],
+    "volume_mm3": 270575.7769121,
+    "paths": {
+      "front": 354,
+      "top": 104,
+      "iso": 92
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "50b4b70fb3237efdd913fe57bc519daee7a39fa3c9c8c43427b93960d0ed1006",
+    "front": "422b8725f02f70904acf7a43e3ef986b88985e4d49a3c737c069c5f7d734176f",
+    "top": "d8cc66b51a705527e1c1021abc8083114a311dbd0aae3c539fd55e92ab127bd3",
+    "iso": "9fd81c66eb1d87567b873ea7e2310e1a1420e6f6646c14f0bbba6bd584e5e5ab"
+  }
+}

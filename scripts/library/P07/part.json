@@ -1,0 +1,89 @@
+{
+  "code": "P07",
+  "name": "法兰盲板",
+  "aliases": "端盖 六孔封板",
+  "kind": "flange",
+  "dims": {
+    "od": 90,
+    "id": 0,
+    "h": 10,
+    "pcd": 72,
+    "n": 6,
+    "hole": 7
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "c4db8a90b0b0",
+  "ports": {
+    "a": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "bore": 0,
+      "outer": 90,
+      "pattern": {
+        "n": 6,
+        "pcd": 72,
+        "hole": 7
+      },
+      "phase_deg": 0
+    },
+    "b": {
+      "point": [
+        0,
+        0,
+        10
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "bore": 0,
+      "outer": 90,
+      "pattern": {
+        "n": 6,
+        "pcd": 72,
+        "hole": 7
+      },
+      "phase_deg": 0
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 3.885780586188048e-14,
+    "spans_xyz_mm": [
+      90.0,
+      90.0,
+      10.0
+    ],
+    "volume_mm3": 61308.1806348,
+    "paths": {
+      "front": 4,
+      "top": 7,
+      "iso": 25
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "parts.py",
+    "use": "illustration",
+    "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "7c8c10b756dd064b98aca0323a5a9bf7afee37eae3ba4d7cd3e2659de9f8a5bc",
+    "front": "6a862210c73b869f7058867b3bfb77d565e2424e02a6646d98d5fa799efe6237",
+    "top": "b7b7c34c2ad508ffa2a4c9d442a69508a3d09729467f3ab7f77d2b197b5602ac",
+    "iso": "918577f6f5bedb3ff2449ffa054c231313a6b9e7cff97e4f5aaedda06cd91e86"
+  }
+}

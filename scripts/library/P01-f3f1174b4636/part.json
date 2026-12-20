@@ -1,0 +1,75 @@
+{
+  "name": "透明观察管",
+  "aliases": "管道 直管 玻璃筒",
+  "kind": "tube",
+  "code": "P01-f3f1174b4636",
+  "dims": {
+    "od": 54,
+    "id": 44,
+    "h": 160.0
+  },
+  "parent": "P01",
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "f3f1174b4636",
+  "ports": {
+    "a": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "bore": 44,
+      "outer": 54
+    },
+    "b": {
+      "point": [
+        0,
+        0,
+        160.0
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "bore": 44,
+      "outer": 54
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 2.1760371282653068e-14,
+    "spans_xyz_mm": [
+      54.0,
+      54.0,
+      160.0
+    ],
+    "volume_mm3": 123150.4320207,
+    "paths": {
+      "front": 4,
+      "top": 2,
+      "iso": 10
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "parts.py",
+    "use": "illustration",
+    "recipe_sha256": "e73e628024680519e04cca32a2a82568480ef2de96ce05a06398b0582e2b586d",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "b47b7d10bd1b694301d843d0ad232df4ae2f6b88c87051255a7d1975468e1ecf",
+    "front": "a8b29332af84d0c63633b8016724542e32a86a816db4952714b8175944930fbc",
+    "top": "690e072e2b1a28dc01ecffc2852f56a133d8fff308e9ee76d8ea97230521cca8",
+    "iso": "3338b2fbd60f398dec90b3bd5615a5a1158b153f113bf3e94f0b9e687b6955fa"
+  }
+}

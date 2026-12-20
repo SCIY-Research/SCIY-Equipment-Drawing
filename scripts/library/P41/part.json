@@ -1,0 +1,70 @@
+{
+  "code": "P41",
+  "name": "方形空心型材",
+  "aliases": "方管 square",
+  "kind": "mech_square",
+  "dims": {
+    "h": 90
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "22fbfa698b67",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        90
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 0.0,
+    "spans_xyz_mm": [
+      40.0,
+      40.0,
+      90.0
+    ],
+    "volume_mm3": 51840.0,
+    "paths": {
+      "front": 4,
+      "top": 8,
+      "iso": 14
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "73ce5682d4929e4f1c8babc30f1baaebb4afb9d15075798bab8158f40832a6fc",
+    "front": "ed2921afd443c52e0b3620f22a507f80dcff2b6a54624661aa3577b240d89fd4",
+    "top": "c8d61d7cf6bf219f17bfc1ba979360d1982217a8fe6c4d6553758a7ceb70860c",
+    "iso": "c5c874c932c0c2ef99a6f6b33ea890c2590b28ba5f8efa3207a9e5e35ee916ec"
+  }
+}

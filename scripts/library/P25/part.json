@@ -1,0 +1,70 @@
+{
+  "code": "P25",
+  "name": "轴承外圈",
+  "aliases": "滚道 race",
+  "kind": "mech_race",
+  "dims": {
+    "h": 20
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "5a5ca9ce90f2",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    },
+    "top": {
+      "point": [
+        0,
+        0,
+        20
+      ],
+      "outward": [
+        0,
+        0,
+        1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 3.175237850427948e-14,
+    "spans_xyz_mm": [
+      64.0,
+      64.0,
+      20.0
+    ],
+    "volume_mm3": 25006.2830543,
+    "paths": {
+      "front": 4,
+      "top": 2,
+      "iso": 13
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "mechanical.py",
+    "use": "illustration",
+    "recipe_sha256": "bafebc0f7c286593261afb03f4f9895933aa37b014d2b680825cfb914dea5ce2",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "40f54a3bdc39396aad6321994744e724e45e366c07b99878989470578e409ffc",
+    "front": "e21728adbd2b1428587515f64f228ae3e679c6814e123ffc0e1c06573ca315f6",
+    "top": "9de0f9bf3cf7102234fbe27db18a0e44232bdefb79455946c26cd181ca840a6c",
+    "iso": "66a86ba119248c9c82bdbb3a1a6401848b19789adbff3ffe80b814cacbdc6582"
+  }
+}

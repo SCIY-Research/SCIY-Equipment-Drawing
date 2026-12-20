@@ -1,0 +1,57 @@
+{
+  "code": "P63",
+  "name": "双缸隔膜泵",
+  "aliases": "实验设备 真空泵 diaphragm",
+  "kind": "lab_diaphragm",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "d3f9d39b2af6",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 1.7541523789077473e-14,
+    "spans_xyz_mm": [
+      152.0,
+      96.0,
+      109.0
+    ],
+    "volume_mm3": 685924.6513043,
+    "paths": {
+      "front": 44,
+      "top": 29,
+      "iso": 77
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "d644a77af2c1fef1e7b83644d5b80b1711df676a9cae078a683b9fcc8022e215",
+    "front": "84b511e0ef4862e017efed42192eeea5e7d908548958b7d79ced0f8090f676fe",
+    "top": "2fee55d91ad11b0480574c0f6fc601291ec99a4f9dc7dd9972c8e69018eba2d6",
+    "iso": "1cd8d7e07b1cbebbd5df72c2a64da34ca54cd0cbc3061dae3dcd03b0acc61002"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "code": "P72",
+  "name": "涡旋混合器",
+  "aliases": "实验设备 振荡器 vortex",
+  "kind": "lab_vortex",
+  "dims": {
+    "scale": 1
+  },
+  "unit": "mm",
+  "status": "geometry-checked",
+  "revision": "1.0.0",
+  "key": "918ed7d7d76f",
+  "ports": {
+    "base": {
+      "point": [
+        0,
+        0,
+        0
+      ],
+      "outward": [
+        0,
+        0,
+        -1
+      ],
+      "role": "datum"
+    }
+  },
+  "audit": {
+    "max_bbox_delta_mm": 0.0,
+    "max_relative_volume_delta": 1.4654943925052066e-14,
+    "spans_xyz_mm": [
+      98.0,
+      101.0,
+      98.0
+    ],
+    "volume_mm3": 452131.3781698,
+    "paths": {
+      "front": 19,
+      "top": 18,
+      "iso": 56
+    }
+  },
+  "origin": {
+    "type": "project-parametric",
+    "source": "lab.py",
+    "use": "illustration",
+    "recipe_sha256": "783bf45426b22e2ace4a1bfe3b9d9f3eebc56fd64a38dee13b734c9b458e72aa",
+    "external_geometry": false,
+    "design_basis": "本地独立几何构造与自定示意尺寸，未经厂商或实物校准。"
+  },
+  "hashes": {
+    "step": "374474b1e1977fd509742d58bcab9f535ba63d864ea93ef028ea3fd71fb96f99",
+    "front": "02c050c6f7dec3dd77a975b1ca58eb0cd7706548a8eb55a03c579777396e6b74",
+    "top": "02ce926edb1700b2fba0b99aae7aa1d2dca4f7d3be82755a38692c199658804c",
+    "iso": "835b1c2e8faa4fc7dc53e524dbb5ff67025c4f69e51a70f324e421c2eb6cdd04"
+  }
+}

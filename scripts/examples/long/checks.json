@@ -1,0 +1,238 @@
+{
+  "max_bbox_delta_mm": 2.2026824808563106e-13,
+  "max_relative_volume_delta": 7.993605777301127e-15,
+  "spans_xyz_mm": [
+    256.0,
+    90.0,
+    90.0
+  ],
+  "instances": {
+    "tube": "P01-f3f1174b4636",
+    "sealL": "P02",
+    "flangeL": "P03",
+    "adapterL": "P04",
+    "stopL1": "P06",
+    "stopL2": "P06",
+    "stopL3": "P06",
+    "stopL4": "P06",
+    "stopL5": "P06",
+    "stopL6": "P06",
+    "sealR": "P02",
+    "flangeR": "P03",
+    "adapterR": "P04",
+    "stopR1": "P06",
+    "stopR2": "P06",
+    "stopR3": "P06",
+    "stopR4": "P06",
+    "stopR5": "P06",
+    "stopR6": "P06",
+    "rod1": "P05-c7a613feb670",
+    "rod2": "P05-c7a613feb670",
+    "rod3": "P05-c7a613feb670",
+    "rod4": "P05-c7a613feb670",
+    "rod5": "P05-c7a613feb670",
+    "rod6": "P05-c7a613feb670"
+  },
+  "definitions": 6,
+  "contact_checks": [
+    [
+      "tube.a",
+      "sealL.a",
+      "face",
+      1.0776891832496e-14
+    ],
+    [
+      "sealL.b",
+      "flangeL.a",
+      "face",
+      0.0
+    ],
+    [
+      "flangeL.b",
+      "adapterL.a",
+      "face",
+      0.0
+    ],
+    [
+      "flangeL.b",
+      "stopL1.a",
+      "hole-seat",
+      0.0
+    ],
+    [
+      "flangeL.b",
+      "stopL2.a",
+      "hole-seat",
+      0.0
+    ],
+    [
+      "flangeL.b",
+      "stopL3.a",
+      "hole-seat",
+      0.0
+    ],
+    [
+      "flangeL.b",
+      "stopL4.a",
+      "hole-seat",
+      0.0
+    ],
+    [
+      "flangeL.b",
+      "stopL5.a",
+      "hole-seat",
+      0.0
+    ],
+    [
+      "flangeL.b",
+      "stopL6.a",
+      "hole-seat",
+      0.0
+    ],
+    [
+      "tube.b",
+      "sealR.a",
+      "face",
+      0.0
+    ],
+    [
+      "sealR.b",
+      "flangeR.a",
+      "face",
+      0.0
+    ],
+    [
+      "flangeR.b",
+      "adapterR.a",
+      "face",
+      0.0
+    ],
+    [
+      "flangeR.b",
+      "stopR1.a",
+      "hole-seat",
+      0.0
+    ],
+    [
+      "flangeR.b",
+      "stopR2.a",
+      "hole-seat",
+      0.0
+    ],
+    [
+      "flangeR.b",
+      "stopR3.a",
+      "hole-seat",
+      0.0
+    ],
+    [
+      "flangeR.b",
+      "stopR4.a",
+      "hole-seat",
+      0.0
+    ],
+    [
+      "flangeR.b",
+      "stopR5.a",
+      "hole-seat",
+      0.0
+    ],
+    [
+      "flangeR.b",
+      "stopR6.a",
+      "hole-seat",
+      0.0
+    ],
+    [
+      "stopL1.b",
+      "rod1.a",
+      "shaft",
+      0.0
+    ],
+    [
+      "stopL2.b",
+      "rod2.a",
+      "shaft",
+      0.0
+    ],
+    [
+      "stopL3.b",
+      "rod3.a",
+      "shaft",
+      0.0
+    ],
+    [
+      "stopL4.b",
+      "rod4.a",
+      "shaft",
+      0.0
+    ],
+    [
+      "stopL5.b",
+      "rod5.a",
+      "shaft",
+      0.0
+    ],
+    [
+      "stopL6.b",
+      "rod6.a",
+      "shaft",
+      0.0
+    ],
+    [
+      "stopR1.b",
+      "rod1.b",
+      "shaft",
+      0.0
+    ],
+    [
+      "stopR2.b",
+      "rod2.b",
+      "shaft",
+      0.0
+    ],
+    [
+      "stopR3.b",
+      "rod3.b",
+      "shaft",
+      0.0
+    ],
+    [
+      "stopR4.b",
+      "rod4.b",
+      "shaft",
+      0.0
+    ],
+    [
+      "stopR5.b",
+      "rod5.b",
+      "shaft",
+      0.0
+    ],
+    [
+      "stopR6.b",
+      "rod6.b",
+      "shaft",
+      0.0
+    ]
+  ],
+  "pairs": 300,
+  "bbox_skipped": 268,
+  "boolean_pairs": 32,
+  "max_common_volume_mm3": 0,
+  "source_hashes": {
+    "P01-f3f1174b4636": "b47b7d10bd1b694301d843d0ad232df4ae2f6b88c87051255a7d1975468e1ecf",
+    "P02": "0dbccff7adb123cf29710f1a7ded15b09d9bc7574be38859ecef8ba92560a91e",
+    "P03": "81a39fb8505955cd5838d4bb30da2eb095f02ce3891e7944aaaf730076068a3d",
+    "P04": "e9490971766b6f710434c136b9bc5fde13cdc5aeb1d694d4ef53fabadc4fb0cc",
+    "P06": "6e0d490738608c6c5543684a120a243dc938319e3aeaff0457f213ffb564e8e9",
+    "P05-c7a613feb670": "457f07ccb07dc3eb54dce348802698ff508bdc0ff7dc0e5de204610e68d24a7c"
+  },
+  "mode": "both",
+  "usage": "通用示意，未经实物标定。回读由 Open CASCADE 完成。",
+  "views": {
+    "iso": 142,
+    "front": 64,
+    "top": 76
+  }
+}

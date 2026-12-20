@@ -1,4 +1,4 @@
-# Master Image Prompts v1.1
+# Master Image Prompts
 
 ## Candidate Master
 
